@@ -20,8 +20,43 @@ The build generates a static `dist/` directory; it needs no Node server or
 database in production. Cloudflare Workers Static Assets is the recommended
 free hosting option for this project. Static-file requests are free/unlimited
 under Cloudflare's current pricing, and a workers.dev address is available.
-Deploying the prebuilt output from the CLI avoids requiring a Git integration.
-No hosting account or deployment has been configured yet.
+The repository is prepared for automatic GitHub deployments with Workers Builds.
+The first deployment is at:
+https://shopify-fullstack-portfolio.launce-portfolio.workers.dev
+GitHub integration must still be connected in the Cloudflare dashboard.
+
+`wrangler.jsonc` serves `dist/` as static assets, enforces trailing slashes and
+returns the custom 404 page for missing routes. No SSR adapter or paid backend
+is needed. `.node-version` selects Node 24.22.1; Wrangler is pinned in the lockfile.
+
+### Connect GitHub to Cloudflare
+
+1. In Cloudflare, open **Workers & Pages** and connect GitHub. If a Worker was
+   already deployed from the CLI, open it, then **Settings > Builds > Connect**.
+2. Authorize Cloudflare for **only** `dayaolauncejoshua/shopify-fullstack-portfolio`.
+3. Use Worker name `shopify-fullstack-portfolio`, matching `wrangler.jsonc`.
+4. Set production branch `main`, root directory `/`, build command
+   `npm run build:cloudflare` and deploy command `npm run deploy`.
+5. Enable automatic production deployments. Non-production previews are optional.
+
+The build command runs type checks, the static build and tests before deployment.
+Dependencies install from the lockfile. A push to `main` then triggers a new
+build and deployment. The checked-in Wrangler config avoids automatic framework
+configuration pull requests. This connects GitHub to Cloudflare, not to ChatGPT.
+Git provider authorization must be completed in your own browser; committing
+configuration alone does not enable automatic deployments.
+
+### Local validation and manual deployment
+
+```sh
+npm run build:cloudflare
+npx wrangler deploy --dry-run
+npm run preview:cloudflare
+```
+
+After signing into Cloudflare, `npm run deploy` publishes the existing `dist/`
+build. It does not rebuild; run the build command first. Never commit Cloudflare
+tokens, `.dev.vars` or `.wrangler` state. The existing ignore rules exclude them.
 
 GitHub Pages is another free option with the public repository, but the current
 root-relative routes/assets need a suitable domain or path configuration first.
@@ -30,6 +65,8 @@ Sources reviewed on 2026-12-15:
 
 - https://developers.cloudflare.com/workers/platform/pricing/
 - https://developers.cloudflare.com/workers/static-assets/get-started/
+- https://developers.cloudflare.com/workers/ci-cd/builds/
+- https://developers.cloudflare.com/workers/ci-cd/builds/configuration/
 - https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
 
 ## Local development
@@ -45,6 +82,8 @@ Open the local URL printed by Astro. Commands:
 
 - `npm run check` — Astro and TypeScript diagnostics.
 - `npm run build` — generate the static site in `dist/`.
+- `npm run build:cloudflare` — type-check, build and test before deployment.
+- `npm run preview:cloudflare` — check routing and assets with Cloudflare's local runtime.
 - `npm test` — verify generated routes, content boundaries, and internal links;
   run after building.
 - `npm run preview` — serve the production build locally.

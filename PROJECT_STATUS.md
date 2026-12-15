@@ -1,4 +1,29 @@
-# Current revision - Portfolio implementation credit
+# Current revision - Cloudflare deployment setup
+
+2026-12-15: prepared the user's requested GitHub-connected Cloudflare deployment.
+Added an assets-only Wrangler config for shopify-fullstack-portfolio, with
+trailing-slash routing and custom 404 responses. Pinned Wrangler 4.173.1 and
+Node 24.22.1. Added build:cloudflare (check/build/test), deploy and local preview
+commands; excluded Wrangler state and development secrets from Git. README
+records the exact main-branch build settings and repository-only authorization.
+The checked-in config avoids Cloudflare's automatic framework-config PRs.
+
+Validation: the full deployment build passes (19 pages, zero type diagnostics,
+all 16 tests; existing large-chunk warning). Wrangler dry run accepts 521 assets.
+Cloudflare local runtime checks pass for homepage, About, Work and selected case
+routes, bundled assets, resume download, trailing-slash redirects and custom
+404 status. Edge checks pass on desktop and emulated mobile: page rendering,
+project navigation, portrait decoding, education content and no page/console
+errors or horizontal overflow. Results are in outputs/cloudflare-preview/.
+
+Cloudflare sign-in and the first manual deployment succeeded. Production URL:
+https://shopify-fullstack-portfolio.launce-portfolio.workers.dev
+Version: 9981fe88-5d24-4f00-bac1-3ee615c30bcd. GitHub authorization in Cloudflare
+and push-triggered redeployment are still pending. Dependency audit reports
+four moderate advisories in Astro's dependency tree; the suggested automatic
+remedy is a major-version change, so no unrelated forced migration is applied.
+
+# Previous revision - Portfolio implementation credit
 
 2026-12-15: added a footer line naming Astro, React, TypeScript, Three.js (React
 Three Fiber) and GSAP. README explains the actual implementation stack and

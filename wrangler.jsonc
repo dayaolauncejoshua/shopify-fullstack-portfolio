@@ -1,0 +1,12 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "shopify-fullstack-portfolio",
+  "compatibility_date": "2026-12-15",
+  "workers_dev": true,
+  "send_metrics": false,
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "force-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

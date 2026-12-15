@@ -1,3 +1,12 @@
+# Deployment setup
+
+The user approved Cloudflare hosting connected to the existing public GitHub
+repo so main-branch pushes can rebuild and deploy. Site content is unchanged.
+Repository configuration is ready and the first Cloudflare deployment succeeded
+at https://shopify-fullstack-portfolio.launce-portfolio.workers.dev. GitHub
+integration and push-triggered deployment remain pending; do not claim automatic
+deployment until that provider state is verified.
+
 # Portfolio implementation credit
 
 2026-12-15: added a shared footer line identifying this site's actual stack:

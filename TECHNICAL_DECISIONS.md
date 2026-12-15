@@ -1,3 +1,26 @@
+# 2026-12-15 - Cloudflare Workers Builds
+
+The user now authorizes GitHub-connected deployment. Use an assets-only Worker
+with no runtime entrypoint, database, paid bindings or Astro SSR adapter.
+wrangler.jsonc points to dist, uses force-trailing-slash to match Astro output,
+and serves 404.html with a real 404 status. Keep workers.dev enabled and Wrangler
+metrics disabled. Pin Wrangler 4.173.1 and a Node version supported by the
+Cloudflare build image (24.22.1), avoiding the older default-runtime risk.
+
+Cloudflare's production build command is npm run build:cloudflare and its deploy
+command is npm run deploy. Build once: there is no Wrangler custom build command.
+The Worker name must match the checked-in config. Keep Cloudflare account IDs,
+credentials and Git integration outside source control; authorize only this
+repository from the dashboard. Local CLI sign-in requests account/user access
+and Worker deployment scopes, without billing or unrelated service permissions.
+The checked-in config prevents autoconfig pull requests; no GitHub Actions
+workflow or notification-setting change is needed.
+
+Wrangler dry-run and local-runtime HTTP/browser validation precede public
+deployment. Keep account authorization, a live URL and push-triggered deployment
+verification as distinct completion steps; local success alone proves none of
+those external states.
+
 # 2026-12-15 - Portfolio stack and hosting guidance
 
 Render an accurate implementation credit in the shared Footer rather than

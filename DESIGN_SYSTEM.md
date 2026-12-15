@@ -1,3 +1,10 @@
+# Deployment behavior
+
+Cloudflare serves the same static design and client-side 3D experience. Keep
+Astro's trailing-slash routes, the authored 404 page, responsive media and all
+static/reduced-motion fallbacks. No hosting badges, provider branding or new
+interface elements are added by deployment setup.
+
 # Portfolio stack credit
 
 A plain text line beneath the footer profile links lists the site's stack.
