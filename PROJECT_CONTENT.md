@@ -1,3 +1,10 @@
+# Portfolio implementation credit
+
+2026-12-15: added a shared footer line identifying this site's actual stack:
+Astro, React, TypeScript, Three.js (React Three Fiber) and GSAP. These technologies
+are confirmed by package.json and the implementation. Keep this separate from
+the broader personal skills; do not imply this Astro site uses Shopify/Tailwind.
+
 # Repository preparation
 
 Only the standalone portfolio application is intended for the requested GitHub

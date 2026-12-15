@@ -1,3 +1,16 @@
+# 2026-12-15 - Portfolio stack and hosting guidance
+
+Render an accurate implementation credit in the shared Footer rather than
+changing the broader professional skills. Confirm the listed technologies from
+package.json/source. The Astro output is static, including client-side React/3D;
+production hosting does not require a running Node server or database.
+
+Current official hosting docs favor Workers Static Assets for new static sites;
+recommend Cloudflare's free static hosting, with GitHub Pages as an alternative
+requiring path/domain setup for this project's root-relative links. Record the
+reviewed sources in README. No provider connection, hosting configuration or
+deployment is authorized by a recommendation request, and none is added.
+
 # 2026-12-15 - Portable repository checks
 
 Use the verified SHA-256 of the original resume in the integrity test instead

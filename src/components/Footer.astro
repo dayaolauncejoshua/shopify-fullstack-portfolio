@@ -9,6 +9,7 @@ import ProfileLinks from './ProfileLinks.astro';
     <a class="contact-heading" href={`mailto:${profile.email}`}><span>Have something<br />in mind?</span><span class="contact-arrow"><Arrow diagonal /></span></a>
     <a class="email-link" href={`mailto:${profile.email}`}>{profile.email}</a>
     <ProfileLinks />
+    <p class="portfolio-stack">Built with Astro, React, TypeScript, Three.js (React Three Fiber), and GSAP.</p>
     <div class="footer-bottom mono">
       <span>© {new Date().getFullYear()} Launce Dayao</span>
       <div><a href="/resume.pdf" data-astro-reload>Resume <Arrow diagonal /></a><a href="#top">Back to top <Arrow /></a></div>
@@ -16,3 +17,12 @@ import ProfileLinks from './ProfileLinks.astro';
     </div>
   </div>
 </footer>
+
+<style>
+  .portfolio-stack {
+    margin-top: 32px;
+    max-width: 70ch;
+    font-size: var(--type-label);
+    line-height: 1.7;
+  }
+</style>

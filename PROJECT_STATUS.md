@@ -1,4 +1,19 @@
-# Current revision - GitHub preparation
+# Current revision - Portfolio implementation credit
+
+2026-12-15: added a footer line naming Astro, React, TypeScript, Three.js (React
+Three Fiber) and GSAP. README explains the actual implementation stack and
+current free hosting options. No hosting account or public deployment is set up.
+Recommend Cloudflare Workers Static Assets for the static build; free plans can
+change and are not a guarantee of permanent service.
+
+Build passes (19 pages; existing large-chunk warning), all 16 tests pass, and
+Astro check reports zero diagnostics across 95 files. Edge checks pass on desktop,
+mobile dark mode, 320px width and with JavaScript disabled: accurate credit,
+readable wrapping, no horizontal overflow, preserved profile links and keyboard
+focus on Resume. Reviewed screenshots/results are in outputs/portfolio-stack/.
+Mobile verification uses emulation.
+
+# Previous revision - GitHub preparation
 
 2026-12-15: prepared the standalone application's initial main-branch snapshot
 for the public dayaolauncejoshua/shopify-fullstack-portfolio repository,

@@ -3,6 +3,35 @@
 An independent Astro portfolio with a React Three Fiber experience. The old clone
 and source references remain outside this application.
 
+## Portfolio stack
+
+- Astro supplies static pages, routing and optimized images.
+- React and TypeScript power the interactive experience.
+- Three.js, React Three Fiber and Drei render the 3D stack field.
+- GSAP coordinates scroll and interaction motion.
+- Custom CSS supplies the visual system; Vite is used through Astro's build.
+
+The shared footer identifies the main portfolio technologies. This differs from
+the broader professional skills shown in the homepage field and About toolkit.
+
+## Hosting
+
+The build generates a static `dist/` directory; it needs no Node server or
+database in production. Cloudflare Workers Static Assets is the recommended
+free hosting option for this project. Static-file requests are free/unlimited
+under Cloudflare's current pricing, and a workers.dev address is available.
+Deploying the prebuilt output from the CLI avoids requiring a Git integration.
+No hosting account or deployment has been configured yet.
+
+GitHub Pages is another free option with the public repository, but the current
+root-relative routes/assets need a suitable domain or path configuration first.
+Free plans and service terms can change; permanent free hosting is not guaranteed.
+Sources reviewed on 2026-12-15:
+
+- https://developers.cloudflare.com/workers/platform/pricing/
+- https://developers.cloudflare.com/workers/static-assets/get-started/
+- https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
+
 ## Local development
 
 Use Node.js 22.23.4+ (required by the locked Astro version; checked with Node 26.13.0).

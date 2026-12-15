@@ -1,3 +1,10 @@
+# Portfolio stack credit
+
+A plain text line beneath the footer profile links lists the site's stack.
+Use the existing label scale (14px minimum), inherited footer color, 1.7 line
+height and a 32px top margin. Allow natural wrapping; keep it separate from the
+copyright/Resume/Back to top utility row. No new badges, icons or controls.
+
 # Homepage skill readability
 
 Skill labels below the homepage projects use clamp(18px, 1.4vw, 28px), weight 500
