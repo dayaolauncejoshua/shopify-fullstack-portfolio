@@ -19,7 +19,14 @@ errors or horizontal overflow. Results are in outputs/cloudflare-preview/.
 Cloudflare sign-in and the first manual deployment succeeded. Production URL:
 https://shopify-fullstack-portfolio.launce-portfolio.workers.dev
 Version: 9981fe88-5d24-4f00-bac1-3ee615c30bcd. GitHub authorization in Cloudflare
-and push-triggered redeployment are still pending. Dependency audit reports
+and push-triggered redeployment are still pending. Public Edge checks pass on
+desktop, emulated mobile dark mode and with JavaScript disabled: page loading,
+project navigation, portrait, education dates, resume download, trailing-slash
+redirect and real 404 responses, with no console errors or horizontal overflow.
+Results are in outputs/cloudflare-live/. The deployment configuration is on
+GitHub main. GitHub checks/statuses currently contain no Cloudflare build; local
+Wrangler authorization does not establish a GitHub-to-Cloudflare connection.
+Dependency audit reports
 four moderate advisories in Astro's dependency tree; the suggested automatic
 remedy is a major-version change, so no unrelated forced migration is applied.
 
