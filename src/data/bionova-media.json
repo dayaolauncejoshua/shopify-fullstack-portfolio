@@ -1,0 +1,23 @@
+{
+  "hero": {
+    "src": "/projects/bionova-florida/hero-1280.webp",
+    "fullSrc": "/projects/bionova-florida/hero-1600.webp",
+    "srcSet": "/projects/bionova-florida/hero-480.webp 480w, /projects/bionova-florida/hero-768.webp 768w, /projects/bionova-florida/hero-1280.webp 1280w, /projects/bionova-florida/hero-1600.webp 1600w",
+    "width": 1600,
+    "height": 854
+  },
+  "bestsellers": {
+    "src": "/projects/bionova-florida/bestsellers-1280.webp",
+    "fullSrc": "/projects/bionova-florida/bestsellers-1600.webp",
+    "srcSet": "/projects/bionova-florida/bestsellers-480.webp 480w, /projects/bionova-florida/bestsellers-768.webp 768w, /projects/bionova-florida/bestsellers-1280.webp 1280w, /projects/bionova-florida/bestsellers-1600.webp 1600w",
+    "width": 1600,
+    "height": 800
+  },
+  "catalog": {
+    "src": "/projects/bionova-florida/catalog-1280.webp",
+    "fullSrc": "/projects/bionova-florida/catalog-1600.webp",
+    "srcSet": "/projects/bionova-florida/catalog-480.webp 480w, /projects/bionova-florida/catalog-768.webp 768w, /projects/bionova-florida/catalog-1280.webp 1280w, /projects/bionova-florida/catalog-1600.webp 1600w",
+    "width": 1600,
+    "height": 1220
+  }
+}

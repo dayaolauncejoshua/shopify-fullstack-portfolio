@@ -1,0 +1,28 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import ProjectPoster from '../../components/ProjectPoster.astro';
+import ProjectGallery from '../../components/ProjectGallery.astro';
+import RolloutDirectory from '../../components/RolloutDirectory.astro';
+import Arrow from '../../components/Arrow.astro';
+import ActionLink from '../../components/ActionLink.astro';
+import { projects } from '../../data/projects';
+import type { Project } from '../../data/projects';
+export function getStaticPaths() { return projects.map(project => ({ params: { slug: project.slug }, props: { project } })); }
+interface Props { project: Project; }
+const { project } = Astro.props;
+const index = projects.findIndex(p => p.slug === project.slug);
+const nextProject = projects[(index + 1) % projects.length];
+---
+<SiteLayout title={`${project.title} — Launce Dayao`} description={project.description}>
+  <article class="case-study wrap">
+    <div class="section-top mono"><a href="/work/">Project index</a><span>{project.category}</span></div>
+    <header class="case-heading"><p class="mono">{project.scope}</p><h1>{project.title}</h1><p class="case-description">{project.description}</p></header>
+    <ProjectPoster project={project} large />
+    {project.media[0]?.type === 'image' && <p class="project-image-note">{project.media[0].caption} <span>Supplied website screenshot</span></p>}
+    {!project.media.length && <p class="media-note mono">Typographic project study. Project screenshots and recordings to follow.</p>}
+    <div class="case-body"><aside class="case-aside"><h2>At a glance</h2><dl><div><dt>Focus</dt><dd>{project.scope}</dd></div><div><dt>Technologies & disciplines</dt><dd>{project.technologies.join(' / ')}</dd></div>{project.attribution && <div><dt>Collaboration</dt><dd>{project.attribution}</dd></div>}</dl>{project.url ? <ActionLink href={project.url} target="_blank" rel="noopener noreferrer" diagonal>Visit website<span class="sr-only"> (opens in a new tab)</span></ActionLink> : <p class="private-note">No public application link is available.</p>}</aside><section class="case-contribution"><h2>My contribution</h2><ul>{project.responsibilities.map(item => <li>{item}</li>)}</ul></section></div>
+    <ProjectGallery project={project} />
+    {project.rolloutStores?.length && <RolloutDirectory stores={project.rolloutStores} />}
+    <a class="next-project" href={`/work/${nextProject.slug}/`}><span class="mono">Next project</span><span>{nextProject.title}</span><Arrow diagonal /></a>
+  </article>
+</SiteLayout>

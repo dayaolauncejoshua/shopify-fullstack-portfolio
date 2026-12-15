@@ -1,0 +1,15 @@
+---
+import type { Project } from '../data/projects';
+import ProjectPoster from './ProjectPoster.astro';
+import Arrow from './Arrow.astro';
+interface Props { project: Project; }
+const { project } = Astro.props;
+---
+<article class="project-card">
+  <a href={`/work/${project.slug}/`} class="project-card-link">
+    <ProjectPoster project={project} />
+    <div class="project-meta"><span class="mono">{project.category}</span><span class="mono">{project.media.length ? 'Project imagery' : 'Typographic study · imagery pending'}</span></div>
+    <div class="project-title-row"><h3>{project.title}</h3><Arrow diagonal /></div>
+    <p class="project-scope">{project.scope}</p>
+  </a>
+</article>

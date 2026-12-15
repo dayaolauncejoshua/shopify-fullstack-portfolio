@@ -1,0 +1,51 @@
+{
+  "cover": {
+    "src": "/projects/veldan/cover-1280.webp",
+    "fullSrc": "/projects/veldan/cover-1920.webp",
+    "srcSet": "/projects/veldan/cover-480.webp 480w, /projects/veldan/cover-768.webp 768w, /projects/veldan/cover-1280.webp 1280w, /projects/veldan/cover-1920.webp 1920w",
+    "width": 1920,
+    "height": 1555
+  },
+  "red": {
+    "src": "/projects/veldan/red-1280.webp",
+    "fullSrc": "/projects/veldan/red-1920.webp",
+    "srcSet": "/projects/veldan/red-480.webp 480w, /projects/veldan/red-768.webp 768w, /projects/veldan/red-1280.webp 1280w, /projects/veldan/red-1920.webp 1920w",
+    "width": 1920,
+    "height": 1487
+  },
+  "white": {
+    "src": "/projects/veldan/white-1280.webp",
+    "fullSrc": "/projects/veldan/white-1920.webp",
+    "srcSet": "/projects/veldan/white-480.webp 480w, /projects/veldan/white-768.webp 768w, /projects/veldan/white-1280.webp 1280w, /projects/veldan/white-1920.webp 1920w",
+    "width": 1920,
+    "height": 1487
+  },
+  "black": {
+    "src": "/projects/veldan/black-1280.webp",
+    "fullSrc": "/projects/veldan/black-1920.webp",
+    "srcSet": "/projects/veldan/black-480.webp 480w, /projects/veldan/black-768.webp 768w, /projects/veldan/black-1280.webp 1280w, /projects/veldan/black-1920.webp 1920w",
+    "width": 1920,
+    "height": 1487
+  },
+  "collection": {
+    "src": "/projects/veldan/collection-1280.webp",
+    "fullSrc": "/projects/veldan/collection-1920.webp",
+    "srcSet": "/projects/veldan/collection-480.webp 480w, /projects/veldan/collection-768.webp 768w, /projects/veldan/collection-1280.webp 1280w, /projects/veldan/collection-1920.webp 1920w",
+    "width": 1920,
+    "height": 1395
+  },
+  "about": {
+    "src": "/projects/veldan/about-1280.webp",
+    "fullSrc": "/projects/veldan/about-1920.webp",
+    "srcSet": "/projects/veldan/about-480.webp 480w, /projects/veldan/about-768.webp 768w, /projects/veldan/about-1280.webp 1280w, /projects/veldan/about-1920.webp 1920w",
+    "width": 1920,
+    "height": 950
+  },
+  "contact": {
+    "src": "/projects/veldan/contact-1280.webp",
+    "fullSrc": "/projects/veldan/contact-1920.webp",
+    "srcSet": "/projects/veldan/contact-480.webp 480w, /projects/veldan/contact-768.webp 768w, /projects/veldan/contact-1280.webp 1280w, /projects/veldan/contact-1920.webp 1920w",
+    "width": 1920,
+    "height": 1171
+  }
+}

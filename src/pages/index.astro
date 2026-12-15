@@ -1,0 +1,82 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import Arrow from '../components/Arrow.astro';
+import ActionLink from '../components/ActionLink.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import WorkingForm from '../experiences/working-form/WorkingForm';
+import { featuredProjects } from '../data/projects';
+import { stack } from '../data/stack';
+import { capabilities } from '../data/profile';
+import CodeAssembly from '../components/CodeAssembly.astro';
+import ScrollRoutes from '../components/ScrollRoutes.astro';
+---
+<SiteLayout>
+<section class="hero wrap" aria-labelledby="hero-title">
+<div class="hero-intro">
+<p class="hero-discipline">Shopify specialist<br />& full-stack developer</p>
+<h1 id="hero-title">I turn ideas into storefronts,<br class="desktop-break" /> applications and connected<br class="desktop-break" /> digital experiences.</h1>
+</div>
+<div class="hero-art">
+<div class="form-stage">
+<img class="form-poster" src="/working-form.jpg" width="1296" height="749" alt="" fetchpriority="high" />
+<WorkingForm client:visible /><p class="sr-only">Technologies and tools: {stack.map(item => item.name).join(', ')}.</p>
+
+<span class="scene-caption mono">My stack / Move your pointer to explore</span>
+</div>
+</div>
+<div class="hero-bottom">
+<svg class="registration" viewBox="0 0 24 24" aria-hidden="true">
+<path d="M12 1v22M1 12h22" stroke="currentColor"/>
+</svg>
+<span class="mono">Launce Joshua Dayao / La Union, PH</span>
+<a href="#selected-work" class="scroll-cue">Scroll to explore <Arrow />
+</a>
+<svg class="registration" viewBox="0 0 24 24" aria-hidden="true">
+<path d="M12 1v22M1 12h22" stroke="currentColor"/>
+</svg>
+</div>
+</section>
+<section class="statement-section wrap">
+<h2 data-reveal>Built to look right.<br />Engineered to work.</h2>
+<CodeAssembly />
+<div class="statement-body">
+<p data-reveal>I'm Launce. I combine thoughtful interfaces with the systems behind them. From custom Shopify experiences to full-stack applications, I care about the details people see and the ones they depend on.</p>
+<p class="statement-experience" data-reveal>I've built Shopify stores across different niches and contribute as both a team lead and a team member.</p>
+<ActionLink href="/about/">My approach</ActionLink>
+</div>
+</section>
+<section id="selected-work" class="selected-section wrap" aria-labelledby="selected-title">
+<ScrollRoutes />
+<div class="section-heading">
+<h2 id="selected-title" data-reveal>Selected work</h2>
+<p>A selection of storefronts and applications.<br />Different challenges. Considered solutions.</p>
+</div>
+<div class="project-grid">{featuredProjects.map(project=>
+<ProjectCard project={project}/>)}</div>
+<div class="all-work-row">
+<span class="mono">Commerce / Applications / AI integration</span>
+<ActionLink href="/work/">All projects</ActionLink>
+</div>
+</section>
+<section class="approach-section">
+<div class="wrap">
+<div class="approach-intro">
+<h2 data-reveal>From the first<br />idea to the<br />final detail.</h2>
+<p>Development connects what an experience could be with how it actually works. Here is where I can help.</p>
+</div>
+<div class="capability-list">{capabilities.map(item=>
+<div class="capability-row" data-reveal>
+<h3>{item.title}</h3>
+<div>
+<p>{item.description}</p>
+<ul class="skill-inline">{item.skills.map(skill=>
+<li>{skill}</li>)}</ul>
+</div>
+</div>)}</div>
+</div>
+</section>
+</SiteLayout>
+
+<style>
+  .statement-experience { margin-top: 24px; }
+</style>

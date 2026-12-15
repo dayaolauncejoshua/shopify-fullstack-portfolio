@@ -1,0 +1,16 @@
+---
+import type { Project } from '../data/projects';
+import Arrow from './Arrow.astro';
+interface Props { project: Project; }
+const { project } = Astro.props;
+const media = project.media.slice(project.media[0]?.type === 'image' ? 1 : 0);
+---
+{media.length > 0 && <section class="case-gallery" aria-labelledby="project-screenshots">
+  <div class="case-gallery-heading"><h2 id="project-screenshots">Project screenshots</h2><p>{project.mediaIntro ?? 'Selected pages and interface details.'}</p></div>
+  <div class="case-gallery-grid">{media.map(item => <figure class:list={['case-media', { 'case-media-half': item.layout === 'half' }]}>
+    {item.type === 'image' ? <a class="case-image-link" data-header-tone={item.headerTone} href={item.fullSrc ?? item.src} target="_blank" rel="noopener noreferrer" aria-label={`Open larger screenshot: ${item.caption ?? item.alt} (opens in a new tab)`}>
+      <img src={item.src} srcset={item.srcSet} sizes={item.layout === 'half' ? '(min-width: 701px) 44vw, 90vw' : '90vw'} alt={item.alt} width={item.width} height={item.height} loading="lazy" decoding="async" />
+    </a> : <video controls playsinline preload="none" poster={item.poster} aria-label={item.alt} width={item.width} height={item.height}><source src={item.src} />{item.captions && <track kind="captions" src={item.captions} srclang="en" label="English" default />}</video>}
+    <figcaption><span>{item.caption ?? item.alt}</span>{item.type === 'image' && <Arrow diagonal />}</figcaption>
+  </figure>)}</div>
+</section>}

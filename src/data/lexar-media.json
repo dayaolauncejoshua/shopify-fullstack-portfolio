@@ -1,0 +1,37 @@
+{
+  "cover": {
+    "src": "/projects/lexar-peptides/cover-550.webp",
+    "fullSrc": "/projects/lexar-peptides/cover-550.webp",
+    "srcSet": "/projects/lexar-peptides/cover-480.webp 480w, /projects/lexar-peptides/cover-550.webp 550w",
+    "width": 550,
+    "height": 390
+  },
+  "hero": {
+    "src": "/projects/lexar-peptides/hero-1280.webp",
+    "fullSrc": "/projects/lexar-peptides/hero-1600.webp",
+    "srcSet": "/projects/lexar-peptides/hero-480.webp 480w, /projects/lexar-peptides/hero-768.webp 768w, /projects/lexar-peptides/hero-1280.webp 1280w, /projects/lexar-peptides/hero-1600.webp 1600w",
+    "width": 1600,
+    "height": 890
+  },
+  "product": {
+    "src": "/projects/lexar-peptides/product-1280.webp",
+    "fullSrc": "/projects/lexar-peptides/product-1600.webp",
+    "srcSet": "/projects/lexar-peptides/product-480.webp 480w, /projects/lexar-peptides/product-768.webp 768w, /projects/lexar-peptides/product-1280.webp 1280w, /projects/lexar-peptides/product-1600.webp 1600w",
+    "width": 1600,
+    "height": 1500
+  },
+  "cart": {
+    "src": "/projects/lexar-peptides/cart-1280.webp",
+    "fullSrc": "/projects/lexar-peptides/cart-1600.webp",
+    "srcSet": "/projects/lexar-peptides/cart-480.webp 480w, /projects/lexar-peptides/cart-768.webp 768w, /projects/lexar-peptides/cart-1280.webp 1280w, /projects/lexar-peptides/cart-1600.webp 1600w",
+    "width": 1600,
+    "height": 1220
+  },
+  "collection": {
+    "src": "/projects/lexar-peptides/collection-1280.webp",
+    "fullSrc": "/projects/lexar-peptides/collection-1600.webp",
+    "srcSet": "/projects/lexar-peptides/collection-480.webp 480w, /projects/lexar-peptides/collection-768.webp 768w, /projects/lexar-peptides/collection-1280.webp 1280w, /projects/lexar-peptides/collection-1600.webp 1600w",
+    "width": 1600,
+    "height": 1060
+  }
+}

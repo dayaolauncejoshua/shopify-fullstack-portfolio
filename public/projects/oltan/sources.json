@@ -1,0 +1,295 @@
+{
+  "description": "Six supplied Oltan screenshots cropped to homepage, collection, product, cart, About and contact/guide views. Repeated footer and extra capture whitespace omitted where practical. Source screenshots are not reconstructed or recolored. Larger links open the chosen crop.",
+  "sources": [
+    {
+      "key": "homepage",
+      "file": "shopoltan.com_.png",
+      "sha256": "37609ed13613a45c5fca18b6e152d93e5d9073b753e9ad7652b9721739390db1",
+      "width": 1975,
+      "height": 5007
+    },
+    {
+      "key": "collection",
+      "file": "shopoltan.com_collections_oltan-streetwear.png",
+      "sha256": "03abd509380b2e16397e4983c43ce49763dad118e51a1524d42179e3fbb002f4",
+      "width": 1975,
+      "height": 2412
+    },
+    {
+      "key": "product",
+      "file": "shopoltan.com_products_oltan-sw-field-tee.png",
+      "sha256": "7604ac4a625910a63e828f1316e903834ba4da80cc75c8bccd88b8e639b792c1",
+      "width": 1975,
+      "height": 2016
+    },
+    {
+      "key": "about",
+      "file": "shopoltan.com_pages_oltan-streetwear.png",
+      "sha256": "2161391771748b4fb6dd9dbb59b8232eaccbb1def7975047df2512d7ebec1c4b",
+      "width": 1975,
+      "height": 1218
+    },
+    {
+      "key": "cart",
+      "file": "shopoltan.com_cart.png",
+      "sha256": "74ce98151ea8f13640470d95e8a7a1e3f20b8eefea6ab9c636bb076dfd1e50e1",
+      "width": 1975,
+      "height": 1218
+    },
+    {
+      "key": "contact",
+      "file": "shopoltan.com_pages_contact.png",
+      "sha256": "496df6198c79ca34307ecf67ab5d966fccb2a52e5eb34c4b65d2ec37d914c90b",
+      "width": 1975,
+      "height": 1218
+    }
+  ],
+  "assets": [
+    {
+      "asset": "cover",
+      "source": "homepage",
+      "crop": {
+        "left": 180,
+        "top": 215,
+        "width": 1034,
+        "height": 580
+      },
+      "variants": [
+        {
+          "src": "/projects/oltan/cover-480.webp",
+          "width": 480,
+          "height": 269,
+          "bytes": 19092
+        },
+        {
+          "src": "/projects/oltan/cover-768.webp",
+          "width": 768,
+          "height": 431,
+          "bytes": 46284
+        },
+        {
+          "src": "/projects/oltan/cover-1034.webp",
+          "width": 1034,
+          "height": 580,
+          "bytes": 82966
+        }
+      ]
+    },
+    {
+      "asset": "hero",
+      "source": "homepage",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1010
+      },
+      "variants": [
+        {
+          "src": "/projects/oltan/hero-480.webp",
+          "width": 480,
+          "height": 245,
+          "bytes": 12180
+        },
+        {
+          "src": "/projects/oltan/hero-768.webp",
+          "width": 768,
+          "height": 393,
+          "bytes": 25024
+        },
+        {
+          "src": "/projects/oltan/hero-1280.webp",
+          "width": 1280,
+          "height": 655,
+          "bytes": 56732
+        },
+        {
+          "src": "/projects/oltan/hero-1920.webp",
+          "width": 1920,
+          "height": 982,
+          "bytes": 113914
+        }
+      ]
+    },
+    {
+      "asset": "collection",
+      "source": "collection",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1030
+      },
+      "variants": [
+        {
+          "src": "/projects/oltan/collection-480.webp",
+          "width": 480,
+          "height": 250,
+          "bytes": 8624
+        },
+        {
+          "src": "/projects/oltan/collection-768.webp",
+          "width": 768,
+          "height": 401,
+          "bytes": 15876
+        },
+        {
+          "src": "/projects/oltan/collection-1280.webp",
+          "width": 1280,
+          "height": 668,
+          "bytes": 33886
+        },
+        {
+          "src": "/projects/oltan/collection-1920.webp",
+          "width": 1920,
+          "height": 1001,
+          "bytes": 66718
+        }
+      ]
+    },
+    {
+      "asset": "product",
+      "source": "product",
+      "crop": {
+        "left": 148,
+        "top": 171,
+        "width": 1680,
+        "height": 850
+      },
+      "variants": [
+        {
+          "src": "/projects/oltan/product-480.webp",
+          "width": 480,
+          "height": 243,
+          "bytes": 8694
+        },
+        {
+          "src": "/projects/oltan/product-768.webp",
+          "width": 768,
+          "height": 389,
+          "bytes": 19094
+        },
+        {
+          "src": "/projects/oltan/product-1280.webp",
+          "width": 1280,
+          "height": 648,
+          "bytes": 45638
+        },
+        {
+          "src": "/projects/oltan/product-1680.webp",
+          "width": 1680,
+          "height": 850,
+          "bytes": 80396
+        }
+      ]
+    },
+    {
+      "asset": "cart",
+      "source": "cart",
+      "crop": {
+        "left": 148,
+        "top": 171,
+        "width": 1680,
+        "height": 545
+      },
+      "variants": [
+        {
+          "src": "/projects/oltan/cart-480.webp",
+          "width": 480,
+          "height": 156,
+          "bytes": 2486
+        },
+        {
+          "src": "/projects/oltan/cart-768.webp",
+          "width": 768,
+          "height": 249,
+          "bytes": 5796
+        },
+        {
+          "src": "/projects/oltan/cart-1280.webp",
+          "width": 1280,
+          "height": 415,
+          "bytes": 13044
+        },
+        {
+          "src": "/projects/oltan/cart-1680.webp",
+          "width": 1680,
+          "height": 545,
+          "bytes": 19896
+        }
+      ]
+    },
+    {
+      "asset": "about",
+      "source": "about",
+      "crop": {
+        "left": 148,
+        "top": 171,
+        "width": 1680,
+        "height": 500
+      },
+      "variants": [
+        {
+          "src": "/projects/oltan/about-480.webp",
+          "width": 480,
+          "height": 143,
+          "bytes": 4158
+        },
+        {
+          "src": "/projects/oltan/about-768.webp",
+          "width": 768,
+          "height": 229,
+          "bytes": 10010
+        },
+        {
+          "src": "/projects/oltan/about-1280.webp",
+          "width": 1280,
+          "height": 381,
+          "bytes": 22380
+        },
+        {
+          "src": "/projects/oltan/about-1680.webp",
+          "width": 1680,
+          "height": 500,
+          "bytes": 37246
+        }
+      ]
+    },
+    {
+      "asset": "contact",
+      "source": "contact",
+      "crop": {
+        "left": 148,
+        "top": 171,
+        "width": 1827,
+        "height": 970
+      },
+      "variants": [
+        {
+          "src": "/projects/oltan/contact-480.webp",
+          "width": 480,
+          "height": 255,
+          "bytes": 6978
+        },
+        {
+          "src": "/projects/oltan/contact-768.webp",
+          "width": 768,
+          "height": 408,
+          "bytes": 15302
+        },
+        {
+          "src": "/projects/oltan/contact-1280.webp",
+          "width": 1280,
+          "height": 680,
+          "bytes": 34322
+        },
+        {
+          "src": "/projects/oltan/contact-1827.webp",
+          "width": 1827,
+          "height": 970,
+          "bytes": 60290
+        }
+      ]
+    }
+  ]
+}

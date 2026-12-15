@@ -1,0 +1,44 @@
+{
+  "cover": {
+    "src": "/projects/kervo-collective/cover-925.webp",
+    "fullSrc": "/projects/kervo-collective/cover-925.webp",
+    "srcSet": "/projects/kervo-collective/cover-480.webp 480w, /projects/kervo-collective/cover-768.webp 768w, /projects/kervo-collective/cover-925.webp 925w",
+    "width": 925,
+    "height": 850
+  },
+  "hero": {
+    "src": "/projects/kervo-collective/hero-1280.webp",
+    "fullSrc": "/projects/kervo-collective/hero-1920.webp",
+    "srcSet": "/projects/kervo-collective/hero-480.webp 480w, /projects/kervo-collective/hero-768.webp 768w, /projects/kervo-collective/hero-1280.webp 1280w, /projects/kervo-collective/hero-1920.webp 1920w",
+    "width": 1920,
+    "height": 996
+  },
+  "collection": {
+    "src": "/projects/kervo-collective/collection-1280.webp",
+    "fullSrc": "/projects/kervo-collective/collection-1920.webp",
+    "srcSet": "/projects/kervo-collective/collection-480.webp 480w, /projects/kervo-collective/collection-768.webp 768w, /projects/kervo-collective/collection-1280.webp 1280w, /projects/kervo-collective/collection-1920.webp 1920w",
+    "width": 1920,
+    "height": 992
+  },
+  "running": {
+    "src": "/projects/kervo-collective/running-1280.webp",
+    "fullSrc": "/projects/kervo-collective/running-1400.webp",
+    "srcSet": "/projects/kervo-collective/running-480.webp 480w, /projects/kervo-collective/running-768.webp 768w, /projects/kervo-collective/running-1280.webp 1280w, /projects/kervo-collective/running-1400.webp 1400w",
+    "width": 1400,
+    "height": 500
+  },
+  "cart": {
+    "src": "/projects/kervo-collective/cart-1280.webp",
+    "fullSrc": "/projects/kervo-collective/cart-1460.webp",
+    "srcSet": "/projects/kervo-collective/cart-480.webp 480w, /projects/kervo-collective/cart-768.webp 768w, /projects/kervo-collective/cart-1280.webp 1280w, /projects/kervo-collective/cart-1460.webp 1460w",
+    "width": 1460,
+    "height": 620
+  },
+  "contact": {
+    "src": "/projects/kervo-collective/contact-1280.webp",
+    "fullSrc": "/projects/kervo-collective/contact-1920.webp",
+    "srcSet": "/projects/kervo-collective/contact-480.webp 480w, /projects/kervo-collective/contact-768.webp 768w, /projects/kervo-collective/contact-1280.webp 1280w, /projects/kervo-collective/contact-1920.webp 1920w",
+    "width": 1920,
+    "height": 1108
+  }
+}

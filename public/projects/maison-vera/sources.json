@@ -1,0 +1,288 @@
+{
+  "description": "Five supplied Maison Vera screenshots cropped to homepage, editorial, collection, point-of-view, shopping-bag and contact views. The complete open guide panel is retained. Repeated footer content is omitted where practical; larger links open the selected crop. Authored imagery and colors are unchanged.",
+  "sources": [
+    {
+      "key": "homepage",
+      "file": "shopmaisonvera.com_.png",
+      "sha256": "a5c23c9f525001f43f114391c4ad937064500fa5579e41b38ef9e65f8940336b",
+      "width": 1975,
+      "height": 8100
+    },
+    {
+      "key": "collection",
+      "file": "shopmaisonvera.com_collections_maison-veyra-edit.png",
+      "sha256": "a07f302da2fed37c4e2977305ac7a9b0641bea24ebf71d0dd3eeceaff9388dcc",
+      "width": 1975,
+      "height": 3735
+    },
+    {
+      "key": "about",
+      "file": "shopmaisonvera.com_pages_our-point-of-view.png",
+      "sha256": "0893e5122d30cc729c2ad56764829f9ffa113da3cdef9463fc76ccce6a6d20d1",
+      "width": 1975,
+      "height": 2102
+    },
+    {
+      "key": "cart",
+      "file": "shopmaisonvera.com_cart.png",
+      "sha256": "d67846b3a993b3e90f47097cab35fcdf40fbdac5e9a4e1fec3386ce0116f7065",
+      "width": 1975,
+      "height": 2095
+    },
+    {
+      "key": "contact",
+      "file": "shopmaisonvera.com_pages_contact.png",
+      "sha256": "807c57ee4f97099fd6941fe71c743e88d4b5d2831df437892c05f165192d897f",
+      "width": 1975,
+      "height": 1900
+    }
+  ],
+  "assets": [
+    {
+      "asset": "cover",
+      "source": "homepage",
+      "crop": {
+        "left": 1070,
+        "top": 270,
+        "width": 905,
+        "height": 900
+      },
+      "variants": [
+        {
+          "src": "/projects/maison-vera/cover-480.webp",
+          "width": 480,
+          "height": 477,
+          "bytes": 23806
+        },
+        {
+          "src": "/projects/maison-vera/cover-768.webp",
+          "width": 768,
+          "height": 764,
+          "bytes": 50270
+        },
+        {
+          "src": "/projects/maison-vera/cover-905.webp",
+          "width": 905,
+          "height": 900,
+          "bytes": 62772
+        }
+      ]
+    },
+    {
+      "asset": "hero",
+      "source": "homepage",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1230
+      },
+      "variants": [
+        {
+          "src": "/projects/maison-vera/hero-480.webp",
+          "width": 480,
+          "height": 299,
+          "bytes": 17162
+        },
+        {
+          "src": "/projects/maison-vera/hero-768.webp",
+          "width": 768,
+          "height": 478,
+          "bytes": 38462
+        },
+        {
+          "src": "/projects/maison-vera/hero-1280.webp",
+          "width": 1280,
+          "height": 797,
+          "bytes": 91424
+        },
+        {
+          "src": "/projects/maison-vera/hero-1920.webp",
+          "width": 1920,
+          "height": 1196,
+          "bytes": 157596
+        }
+      ]
+    },
+    {
+      "asset": "collection",
+      "source": "collection",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1450
+      },
+      "variants": [
+        {
+          "src": "/projects/maison-vera/collection-480.webp",
+          "width": 480,
+          "height": 352,
+          "bytes": 10892
+        },
+        {
+          "src": "/projects/maison-vera/collection-768.webp",
+          "width": 768,
+          "height": 564,
+          "bytes": 21326
+        },
+        {
+          "src": "/projects/maison-vera/collection-1280.webp",
+          "width": 1280,
+          "height": 940,
+          "bytes": 44698
+        },
+        {
+          "src": "/projects/maison-vera/collection-1920.webp",
+          "width": 1920,
+          "height": 1410,
+          "bytes": 80044
+        }
+      ]
+    },
+    {
+      "asset": "editorial",
+      "source": "homepage",
+      "crop": {
+        "left": 0,
+        "top": 4191,
+        "width": 1975,
+        "height": 650
+      },
+      "variants": [
+        {
+          "src": "/projects/maison-vera/editorial-480.webp",
+          "width": 480,
+          "height": 158,
+          "bytes": 8174
+        },
+        {
+          "src": "/projects/maison-vera/editorial-768.webp",
+          "width": 768,
+          "height": 253,
+          "bytes": 17456
+        },
+        {
+          "src": "/projects/maison-vera/editorial-1280.webp",
+          "width": 1280,
+          "height": 421,
+          "bytes": 38416
+        },
+        {
+          "src": "/projects/maison-vera/editorial-1920.webp",
+          "width": 1920,
+          "height": 632,
+          "bytes": 64184
+        }
+      ]
+    },
+    {
+      "asset": "about",
+      "source": "about",
+      "crop": {
+        "left": 0,
+        "top": 341,
+        "width": 1975,
+        "height": 779
+      },
+      "variants": [
+        {
+          "src": "/projects/maison-vera/about-480.webp",
+          "width": 480,
+          "height": 189,
+          "bytes": 5462
+        },
+        {
+          "src": "/projects/maison-vera/about-768.webp",
+          "width": 768,
+          "height": 303,
+          "bytes": 13348
+        },
+        {
+          "src": "/projects/maison-vera/about-1280.webp",
+          "width": 1280,
+          "height": 505,
+          "bytes": 30792
+        },
+        {
+          "src": "/projects/maison-vera/about-1920.webp",
+          "width": 1920,
+          "height": 757,
+          "bytes": 54926
+        }
+      ]
+    },
+    {
+      "asset": "cart",
+      "source": "cart",
+      "crop": {
+        "left": 0,
+        "top": 341,
+        "width": 1975,
+        "height": 874
+      },
+      "variants": [
+        {
+          "src": "/projects/maison-vera/cart-480.webp",
+          "width": 480,
+          "height": 212,
+          "bytes": 4908
+        },
+        {
+          "src": "/projects/maison-vera/cart-768.webp",
+          "width": 768,
+          "height": 340,
+          "bytes": 9422
+        },
+        {
+          "src": "/projects/maison-vera/cart-1280.webp",
+          "width": 1280,
+          "height": 566,
+          "bytes": 21046
+        },
+        {
+          "src": "/projects/maison-vera/cart-1920.webp",
+          "width": 1920,
+          "height": 850,
+          "bytes": 38364
+        }
+      ]
+    },
+    {
+      "asset": "contact",
+      "source": "contact",
+      "crop": {
+        "left": 0,
+        "top": 341,
+        "width": 1975,
+        "height": 794
+      },
+      "variants": [
+        {
+          "src": "/projects/maison-vera/contact-480.webp",
+          "width": 480,
+          "height": 193,
+          "bytes": 4706
+        },
+        {
+          "src": "/projects/maison-vera/contact-768.webp",
+          "width": 768,
+          "height": 309,
+          "bytes": 9212
+        },
+        {
+          "src": "/projects/maison-vera/contact-1280.webp",
+          "width": 1280,
+          "height": 515,
+          "bytes": 19856
+        },
+        {
+          "src": "/projects/maison-vera/contact-1920.webp",
+          "width": 1920,
+          "height": 772,
+          "bytes": 35142
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import { profile, capabilities } from '../data/profile';
+import ActionLink from '../components/ActionLink.astro';
+import { Image } from 'astro:assets';
+import portrait from '../assets/launce-dayao.png';
+import ProfileLinks from '../components/ProfileLinks.astro';
+---
+<SiteLayout title="About — Launce Dayao" description={profile.statement}>
+  <section class="page-heading wrap">
+    <div class="section-top mono"><span>A little about me</span><span>La Union, Philippines</span></div>
+    <h1>From using software<br />to building it.</h1>
+    <p>I’m Launce Joshua Dayao, a Shopify specialist and full-stack developer. I enjoy understanding how things work, building for real people, and learning as I go.</p>
+    <ProfileLinks />
+  </section>
+  <section class="about-story wrap" aria-labelledby="story-title">
+    <figure class="about-portrait">
+      <Image src={portrait} alt="Portrait of Launce Joshua Dayao" widths={[480, 768, 1254]}
+        sizes="(min-width: 701px) 45vw, 90vw" format="webp" quality={90}
+        loading="lazy" decoding="async" />
+    </figure>
+    <div>
+      <h2 id="story-title">Programming took time to click.</h2>
+      <p>Programming didn’t come easily to me at first. An interest in cybersecurity drew me toward IT, and building websites and applications gave me a new appreciation for the software I use every day. I started to understand the work behind it and wanted to build things like that myself.</p>
+      <p>These days, I especially enjoy Shopify work. I like talking directly with clients, understanding what they need, and seeing the finished work meet their expectations. Figuring out something I initially thought I couldn’t build is particularly satisfying.</p>
+      <p>I’m proud of the effort I put into every project. Each one is a chance to improve on what I knew before.</p>
+      <ActionLink href="/resume.pdf" diagonal>Read my resume</ActionLink>
+    </div>
+  </section>
+  <section class="wrap about-working" aria-labelledby="working-title">
+    <div class="section-top mono"><span>How I work</span><span>Learning & teamwork</span></div>
+    <h2 id="working-title">Understand the problem.<br />Keep people involved.</h2>
+    <div class="about-working-grid">
+      <div>
+        <h3>Learn before implementing.</h3>
+        <p>I start with the instructions and documentation, then research how something fits the project. I look for possible blockers and things to avoid before I implement it. When a concept or term is unfamiliar, I sometimes use AI to help explain it in simpler language.</p>
+        <p>I want to keep improving my current skills and learn new tools and technologies that help me do better work.</p>
+      </div>
+      <div>
+        <h3>Support the team in either role.</h3>
+        <p>I’ve been both a leader and a team member. When I lead, I keep communication open and take people’s recommendations seriously. Everyone should have room to contribute.</p>
+        <p>As a member, I share updates, offer suggestions, and ask where I can help. I want the person leading to feel supported, too.</p>
+      </div>
+    </div>
+  </section>
+  <section class="wrap about-experience" aria-labelledby="experience-title">
+    <div class="section-top mono"><span>Experience</span><span>Development & delivery</span></div>
+    <h2 id="experience-title">Building. Connecting.<br />Following through.</h2>
+    <div class="experience-entry">
+      <span class="mono">Sep 2025 — Present</span>
+      <div><h3>Shopify E-Commerce Specialist / Technical Lead</h3><p class="mono">Freelance / Agency-based</p><p>Custom themes and sections, storefront launches, subscriptions and integrations, media performance, QA and merchant documentation.</p></div>
+    </div>
+    <div class="experience-entry">
+      <span class="mono">Jul 2025 — Present</span>
+      <div><h3>Full Stack Developer / AI-Assisted Software Engineer</h3><p class="mono">Freelance / Team-based</p><p>React and TypeScript applications, Node.js services, PostgreSQL databases, AI and messaging integrations, media workflows and deployment.</p></div>
+    </div>
+  </section>
+  <section class="wrap about-education" aria-labelledby="education-title">
+    <h2 id="education-title">Education</h2>
+    <div class="experience-entry">
+      <span class="mono">2021 &ndash; 2025</span>
+      <div>
+        <h3>BS Information Technology Major in Mobile and Web Technologies</h3>
+        <p>Pangasinan State University - Urdaneta City Campus</p>
+      </div>
+    </div>
+  </section>
+  <section class="wrap about-capabilities" aria-labelledby="toolkit-title"><div class="section-top mono"><span>Areas of focus</span><span>Tools follow the problem</span></div><h2 id="toolkit-title">A connected toolkit.</h2><div class="toolkit-grid">{capabilities.map(item => <div><h3>{item.title}</h3><ul>{item.skills.map(skill => <li>{skill}</li>)}</ul></div>)}</div></section>
+  <section class="wrap about-interests" aria-labelledby="interests-title">
+    <div class="section-top mono"><span>Outside development</span><span>Gaming & travel</span></div>
+    <div class="about-interests-copy">
+      <h2 id="interests-title">A longtime interest<br />in computers.</h2>
+      <p>I’ve enjoyed computer games since I was a kid. That’s probably part of what made working with computers feel like a natural direction for me. I also enjoy travelling.</p>
+    </div>
+  </section>
+</SiteLayout>
+
+<style>
+  .about-portrait { min-width: 0; }
+  .about-portrait img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    border-radius: 16px;
+  }
+  .about-story p, .about-working-grid p, .about-interests-copy p {
+    font-size: clamp(18px, 1.4vw, 26px);
+    line-height: 1.6;
+    color: var(--muted);
+  }
+  .about-working, .about-interests, .about-education { padding-bottom: var(--space-section); }
+  .about-education h2 { margin-bottom: 42px; }
+  .about-working h2 { margin-block: 42px 55px; }
+  .about-working-grid, .about-interests-copy {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(35px, 6vw, 90px);
+  }
+  .about-working-grid h3 { font-size: clamp(24px, 2vw, 36px); margin-bottom: 20px; }
+  .about-working-grid p + p { margin-top: 20px; }
+  .about-interests-copy { margin-top: 42px; align-items: start; }
+  .about-interests-copy h2 { font-size: clamp(32px, 3vw, 48px); }
+  @media (max-width: 700px) {
+    .about-working-grid, .about-interests-copy { grid-template-columns: 1fr; }
+    .about-working h2 { margin-block: 32px 35px; }
+    .about-interests-copy { margin-top: 32px; }
+  }
+</style>

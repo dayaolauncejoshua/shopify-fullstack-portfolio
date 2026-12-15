@@ -1,0 +1,93 @@
+{
+  "romy": {
+    "src": "/projects/romy/homepage-thumbnail-1280.webp",
+    "fullSrc": "/projects/romy/homepage-thumbnail-1957.webp",
+    "srcSet": "/projects/romy/homepage-thumbnail-480.webp 480w, /projects/romy/homepage-thumbnail-768.webp 768w, /projects/romy/homepage-thumbnail-1280.webp 1280w, /projects/romy/homepage-thumbnail-1920.webp 1920w, /projects/romy/homepage-thumbnail-1957.webp 1957w",
+    "width": 1957,
+    "height": 1223
+  },
+  "senior-care-essentials": {
+    "src": "/projects/senior-care-essentials/homepage-thumbnail-1280.webp",
+    "fullSrc": "/projects/senior-care-essentials/homepage-thumbnail-1975.webp",
+    "srcSet": "/projects/senior-care-essentials/homepage-thumbnail-480.webp 480w, /projects/senior-care-essentials/homepage-thumbnail-768.webp 768w, /projects/senior-care-essentials/homepage-thumbnail-1280.webp 1280w, /projects/senior-care-essentials/homepage-thumbnail-1920.webp 1920w, /projects/senior-care-essentials/homepage-thumbnail-1975.webp 1975w",
+    "width": 1975,
+    "height": 1234
+  },
+  "solenne-living": {
+    "src": "/projects/solenne-living/homepage-thumbnail-1280.webp",
+    "fullSrc": "/projects/solenne-living/homepage-thumbnail-1975.webp",
+    "srcSet": "/projects/solenne-living/homepage-thumbnail-480.webp 480w, /projects/solenne-living/homepage-thumbnail-768.webp 768w, /projects/solenne-living/homepage-thumbnail-1280.webp 1280w, /projects/solenne-living/homepage-thumbnail-1920.webp 1920w, /projects/solenne-living/homepage-thumbnail-1975.webp 1975w",
+    "width": 1975,
+    "height": 1234
+  },
+  "veldan": {
+    "src": "/projects/veldan/homepage-thumbnail-1280.webp",
+    "fullSrc": "/projects/veldan/homepage-thumbnail-1975.webp",
+    "srcSet": "/projects/veldan/homepage-thumbnail-480.webp 480w, /projects/veldan/homepage-thumbnail-768.webp 768w, /projects/veldan/homepage-thumbnail-1280.webp 1280w, /projects/veldan/homepage-thumbnail-1920.webp 1920w, /projects/veldan/homepage-thumbnail-1975.webp 1975w",
+    "width": 1975,
+    "height": 1234
+  },
+  "oltan": {
+    "src": "/projects/oltan/homepage-thumbnail-1280.webp",
+    "fullSrc": "/projects/oltan/homepage-thumbnail-1975.webp",
+    "srcSet": "/projects/oltan/homepage-thumbnail-480.webp 480w, /projects/oltan/homepage-thumbnail-768.webp 768w, /projects/oltan/homepage-thumbnail-1280.webp 1280w, /projects/oltan/homepage-thumbnail-1920.webp 1920w, /projects/oltan/homepage-thumbnail-1975.webp 1975w",
+    "width": 1975,
+    "height": 1234
+  },
+  "kervo-collective": {
+    "src": "/projects/kervo-collective/homepage-thumbnail-1280.webp",
+    "fullSrc": "/projects/kervo-collective/homepage-thumbnail-1975.webp",
+    "srcSet": "/projects/kervo-collective/homepage-thumbnail-480.webp 480w, /projects/kervo-collective/homepage-thumbnail-768.webp 768w, /projects/kervo-collective/homepage-thumbnail-1280.webp 1280w, /projects/kervo-collective/homepage-thumbnail-1920.webp 1920w, /projects/kervo-collective/homepage-thumbnail-1975.webp 1975w",
+    "width": 1975,
+    "height": 1234
+  },
+  "merrow-supply": {
+    "src": "/projects/merrow-supply/homepage-thumbnail-1280.webp",
+    "fullSrc": "/projects/merrow-supply/homepage-thumbnail-1975.webp",
+    "srcSet": "/projects/merrow-supply/homepage-thumbnail-480.webp 480w, /projects/merrow-supply/homepage-thumbnail-768.webp 768w, /projects/merrow-supply/homepage-thumbnail-1280.webp 1280w, /projects/merrow-supply/homepage-thumbnail-1920.webp 1920w, /projects/merrow-supply/homepage-thumbnail-1975.webp 1975w",
+    "width": 1975,
+    "height": 1234
+  },
+  "maison-vera": {
+    "src": "/projects/maison-vera/homepage-thumbnail-1280.webp",
+    "fullSrc": "/projects/maison-vera/homepage-thumbnail-1975.webp",
+    "srcSet": "/projects/maison-vera/homepage-thumbnail-480.webp 480w, /projects/maison-vera/homepage-thumbnail-768.webp 768w, /projects/maison-vera/homepage-thumbnail-1280.webp 1280w, /projects/maison-vera/homepage-thumbnail-1920.webp 1920w, /projects/maison-vera/homepage-thumbnail-1975.webp 1975w",
+    "width": 1975,
+    "height": 1234
+  },
+  "aven-and-co": {
+    "src": "/projects/aven-and-co/homepage-thumbnail-1280.webp",
+    "fullSrc": "/projects/aven-and-co/homepage-thumbnail-1975.webp",
+    "srcSet": "/projects/aven-and-co/homepage-thumbnail-480.webp 480w, /projects/aven-and-co/homepage-thumbnail-768.webp 768w, /projects/aven-and-co/homepage-thumbnail-1280.webp 1280w, /projects/aven-and-co/homepage-thumbnail-1920.webp 1920w, /projects/aven-and-co/homepage-thumbnail-1975.webp 1975w",
+    "width": 1975,
+    "height": 1234
+  },
+  "issue-no": {
+    "src": "/projects/issue-no/homepage-thumbnail-1280.webp",
+    "fullSrc": "/projects/issue-no/homepage-thumbnail-1600.webp",
+    "srcSet": "/projects/issue-no/homepage-thumbnail-480.webp 480w, /projects/issue-no/homepage-thumbnail-768.webp 768w, /projects/issue-no/homepage-thumbnail-1280.webp 1280w, /projects/issue-no/homepage-thumbnail-1600.webp 1600w",
+    "width": 1600,
+    "height": 1000
+  },
+  "montreal-peptides": {
+    "src": "/projects/montreal-peptides/homepage-thumbnail-1280.webp",
+    "fullSrc": "/projects/montreal-peptides/homepage-thumbnail-1600.webp",
+    "srcSet": "/projects/montreal-peptides/homepage-thumbnail-480.webp 480w, /projects/montreal-peptides/homepage-thumbnail-768.webp 768w, /projects/montreal-peptides/homepage-thumbnail-1280.webp 1280w, /projects/montreal-peptides/homepage-thumbnail-1600.webp 1600w",
+    "width": 1600,
+    "height": 1000
+  },
+  "lexar-peptides": {
+    "src": "/projects/lexar-peptides/homepage-thumbnail-1280.webp",
+    "fullSrc": "/projects/lexar-peptides/homepage-thumbnail-1600.webp",
+    "srcSet": "/projects/lexar-peptides/homepage-thumbnail-480.webp 480w, /projects/lexar-peptides/homepage-thumbnail-768.webp 768w, /projects/lexar-peptides/homepage-thumbnail-1280.webp 1280w, /projects/lexar-peptides/homepage-thumbnail-1600.webp 1600w",
+    "width": 1600,
+    "height": 1000
+  },
+  "bionova-florida": {
+    "src": "/projects/bionova-florida/homepage-thumbnail-1280.webp",
+    "fullSrc": "/projects/bionova-florida/homepage-thumbnail-1600.webp",
+    "srcSet": "/projects/bionova-florida/homepage-thumbnail-480.webp 480w, /projects/bionova-florida/homepage-thumbnail-768.webp 768w, /projects/bionova-florida/homepage-thumbnail-1280.webp 1280w, /projects/bionova-florida/homepage-thumbnail-1600.webp 1600w",
+    "width": 1600,
+    "height": 1000
+  }
+}

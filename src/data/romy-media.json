@@ -1,0 +1,72 @@
+{
+  "cover": {
+    "src": "/projects/romy/cover-1280.webp",
+    "fullSrc": "/projects/romy/cover-1920.webp",
+    "srcSet": "/projects/romy/cover-480.webp 480w, /projects/romy/cover-768.webp 768w, /projects/romy/cover-1280.webp 1280w, /projects/romy/cover-1920.webp 1920w",
+    "width": 1920,
+    "height": 1609
+  },
+  "hero": {
+    "src": "/projects/romy/hero-1280.webp",
+    "fullSrc": "/projects/romy/hero-1920.webp",
+    "srcSet": "/projects/romy/hero-480.webp 480w, /projects/romy/hero-768.webp 768w, /projects/romy/hero-1280.webp 1280w, /projects/romy/hero-1920.webp 1920w",
+    "width": 1920,
+    "height": 804
+  },
+  "forever-campaign": {
+    "src": "/projects/romy/forever-campaign-1280.webp",
+    "fullSrc": "/projects/romy/forever-campaign-1920.webp",
+    "srcSet": "/projects/romy/forever-campaign-480.webp 480w, /projects/romy/forever-campaign-768.webp 768w, /projects/romy/forever-campaign-1280.webp 1280w, /projects/romy/forever-campaign-1920.webp 1920w",
+    "width": 1920,
+    "height": 1594
+  },
+  "campaigns": {
+    "src": "/projects/romy/campaigns-1280.webp",
+    "fullSrc": "/projects/romy/campaigns-1920.webp",
+    "srcSet": "/projects/romy/campaigns-480.webp 480w, /projects/romy/campaigns-768.webp 768w, /projects/romy/campaigns-1280.webp 1280w, /projects/romy/campaigns-1920.webp 1920w",
+    "width": 1920,
+    "height": 996
+  },
+  "stories": {
+    "src": "/projects/romy/stories-1280.webp",
+    "fullSrc": "/projects/romy/stories-1920.webp",
+    "srcSet": "/projects/romy/stories-480.webp 480w, /projects/romy/stories-768.webp 768w, /projects/romy/stories-1280.webp 1280w, /projects/romy/stories-1920.webp 1920w",
+    "width": 1920,
+    "height": 996
+  },
+  "founder-notes": {
+    "src": "/projects/romy/founder-notes-1280.webp",
+    "fullSrc": "/projects/romy/founder-notes-1920.webp",
+    "srcSet": "/projects/romy/founder-notes-480.webp 480w, /projects/romy/founder-notes-768.webp 768w, /projects/romy/founder-notes-1280.webp 1280w, /projects/romy/founder-notes-1920.webp 1920w",
+    "width": 1920,
+    "height": 1619
+  },
+  "mega-menu": {
+    "src": "/projects/romy/mega-menu-1280.webp",
+    "fullSrc": "/projects/romy/mega-menu-1920.webp",
+    "srcSet": "/projects/romy/mega-menu-480.webp 480w, /projects/romy/mega-menu-768.webp 768w, /projects/romy/mega-menu-1280.webp 1280w, /projects/romy/mega-menu-1920.webp 1920w",
+    "width": 1920,
+    "height": 657
+  },
+  "film": {
+    "src": "/projects/romy/film-1280.webp",
+    "fullSrc": "/projects/romy/film-1920.webp",
+    "srcSet": "/projects/romy/film-480.webp 480w, /projects/romy/film-768.webp 768w, /projects/romy/film-1280.webp 1280w, /projects/romy/film-1920.webp 1920w",
+    "width": 1920,
+    "height": 1069
+  },
+  "homepage": {
+    "src": "/projects/romy/homepage-1280.webp",
+    "fullSrc": "/projects/romy/homepage-1920.webp",
+    "srcSet": "/projects/romy/homepage-480.webp 480w, /projects/romy/homepage-768.webp 768w, /projects/romy/homepage-1280.webp 1280w, /projects/romy/homepage-1920.webp 1920w",
+    "width": 1920,
+    "height": 2080
+  },
+  "location": {
+    "src": "/projects/romy/location-660.webp",
+    "fullSrc": "/projects/romy/location-660.webp",
+    "srcSet": "/projects/romy/location-480.webp 480w, /projects/romy/location-660.webp 660w",
+    "width": 660,
+    "height": 920
+  }
+}

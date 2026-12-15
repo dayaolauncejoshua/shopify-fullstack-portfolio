@@ -1,0 +1,18 @@
+---
+import Arrow from './Arrow.astro';
+import { profile } from '../data/profile';
+import ProfileLinks from './ProfileLinks.astro';
+---
+<footer id="contact" class="site-footer">
+  <div class="wrap">
+    <div class="section-top"><span class="mono">A conversation is a good start.</span><span class="mono">Commerce / Applications / Collaboration</span></div>
+    <a class="contact-heading" href={`mailto:${profile.email}`}><span>Have something<br />in mind?</span><span class="contact-arrow"><Arrow diagonal /></span></a>
+    <a class="email-link" href={`mailto:${profile.email}`}>{profile.email}</a>
+    <ProfileLinks />
+    <div class="footer-bottom mono">
+      <span>© {new Date().getFullYear()} Launce Dayao</span>
+      <div><a href="/resume.pdf" data-astro-reload>Resume <Arrow diagonal /></a><a href="#top">Back to top <Arrow /></a></div>
+      <span>Made with intent.</span>
+    </div>
+  </div>
+</footer>

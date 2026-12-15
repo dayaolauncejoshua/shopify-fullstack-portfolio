@@ -1,0 +1,8 @@
+---
+import { brand } from '../data/brand';
+interface Props { class?: string; }
+const { class: className } = Astro.props;
+---
+<svg class:list={['brand-mark', className]} viewBox={brand.viewBox} fill="currentColor" aria-hidden="true">
+  {brand.paths.map((path, index) => <path class={`brand-stroke brand-stroke-${index}`} fill={brand.fills[index]} fill-rule="evenodd" d={path} />)}
+</svg>

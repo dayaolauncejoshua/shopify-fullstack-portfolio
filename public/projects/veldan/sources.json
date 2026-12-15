@@ -1,0 +1,301 @@
+{
+  "description": "Six supplied Veldan screenshots, cropped to homepage color variants, an editorial card preview, collection controls and first product row, About content, and contact/chat view. Repeated footer and uncaptured/lazy media areas excluded. No reconstructed screenshot pixels. Larger links open the selected crop.",
+  "sources": [
+    {
+      "key": "red",
+      "file": "shopveldan.com_ RED.png",
+      "sha256": "b36d1b7d957ae809b843c2305c4f2fd1ceceaf48fc8af68247491e64e5f57831",
+      "width": 1975,
+      "height": 7882
+    },
+    {
+      "key": "white",
+      "file": "shopveldan.com_ WHITE.png",
+      "sha256": "df0705de0a8ef22c8b6db346b586ba26efcb206b129bdd2af47278b0f63dc694",
+      "width": 1975,
+      "height": 7882
+    },
+    {
+      "key": "black",
+      "file": "shopveldan.com_ BLACK.png",
+      "sha256": "7263f9dc7dd6f90e10bc13b78ac5dbf1e75d3cd3d7dfb9bf54f8c0c8b5c4e554",
+      "width": 1975,
+      "height": 7882
+    },
+    {
+      "key": "collection",
+      "file": "shopveldan.com_collections_all.png",
+      "sha256": "9095f8e6b5e6fe9adb3aa2fa19e0a957cf6064a8c2aa3fa0634e716cb28d2544",
+      "width": 1975,
+      "height": 4790
+    },
+    {
+      "key": "about",
+      "file": "shopveldan.com_pages_about.png",
+      "sha256": "0d4d6418ab0a1a68bbfb1c1db8a027cf3e8ee213933e759de96de230c5b4fa15",
+      "width": 1975,
+      "height": 1639
+    },
+    {
+      "key": "contact",
+      "file": "shopveldan.com_pages_contact + chat support.png",
+      "sha256": "db268d0952325fc8a40f46ac36fcd7ac3e6cec860c3ff88d44afa616d90fb65e",
+      "width": 1975,
+      "height": 1605
+    }
+  ],
+  "assets": [
+    {
+      "asset": "cover",
+      "source": "red",
+      "crop": {
+        "left": 0,
+        "top": 1534,
+        "width": 1975,
+        "height": 1600
+      },
+      "variants": [
+        {
+          "src": "/projects/veldan/cover-480.webp",
+          "width": 480,
+          "height": 389,
+          "bytes": 24810
+        },
+        {
+          "src": "/projects/veldan/cover-768.webp",
+          "width": 768,
+          "height": 622,
+          "bytes": 53568
+        },
+        {
+          "src": "/projects/veldan/cover-1280.webp",
+          "width": 1280,
+          "height": 1037,
+          "bytes": 114834
+        },
+        {
+          "src": "/projects/veldan/cover-1920.webp",
+          "width": 1920,
+          "height": 1555,
+          "bytes": 189736
+        }
+      ]
+    },
+    {
+      "asset": "red",
+      "source": "red",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1530
+      },
+      "variants": [
+        {
+          "src": "/projects/veldan/red-480.webp",
+          "width": 480,
+          "height": 372,
+          "bytes": 15088
+        },
+        {
+          "src": "/projects/veldan/red-768.webp",
+          "width": 768,
+          "height": 595,
+          "bytes": 27658
+        },
+        {
+          "src": "/projects/veldan/red-1280.webp",
+          "width": 1280,
+          "height": 992,
+          "bytes": 58364
+        },
+        {
+          "src": "/projects/veldan/red-1920.webp",
+          "width": 1920,
+          "height": 1487,
+          "bytes": 110990
+        }
+      ]
+    },
+    {
+      "asset": "white",
+      "source": "white",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1530
+      },
+      "variants": [
+        {
+          "src": "/projects/veldan/white-480.webp",
+          "width": 480,
+          "height": 372,
+          "bytes": 14766
+        },
+        {
+          "src": "/projects/veldan/white-768.webp",
+          "width": 768,
+          "height": 595,
+          "bytes": 26246
+        },
+        {
+          "src": "/projects/veldan/white-1280.webp",
+          "width": 1280,
+          "height": 992,
+          "bytes": 57106
+        },
+        {
+          "src": "/projects/veldan/white-1920.webp",
+          "width": 1920,
+          "height": 1487,
+          "bytes": 109860
+        }
+      ]
+    },
+    {
+      "asset": "black",
+      "source": "black",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1530
+      },
+      "variants": [
+        {
+          "src": "/projects/veldan/black-480.webp",
+          "width": 480,
+          "height": 372,
+          "bytes": 14164
+        },
+        {
+          "src": "/projects/veldan/black-768.webp",
+          "width": 768,
+          "height": 595,
+          "bytes": 26038
+        },
+        {
+          "src": "/projects/veldan/black-1280.webp",
+          "width": 1280,
+          "height": 992,
+          "bytes": 56572
+        },
+        {
+          "src": "/projects/veldan/black-1920.webp",
+          "width": 1920,
+          "height": 1487,
+          "bytes": 107832
+        }
+      ]
+    },
+    {
+      "asset": "collection",
+      "source": "collection",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1435
+      },
+      "variants": [
+        {
+          "src": "/projects/veldan/collection-480.webp",
+          "width": 480,
+          "height": 349,
+          "bytes": 11676
+        },
+        {
+          "src": "/projects/veldan/collection-768.webp",
+          "width": 768,
+          "height": 558,
+          "bytes": 23052
+        },
+        {
+          "src": "/projects/veldan/collection-1280.webp",
+          "width": 1280,
+          "height": 930,
+          "bytes": 52482
+        },
+        {
+          "src": "/projects/veldan/collection-1920.webp",
+          "width": 1920,
+          "height": 1395,
+          "bytes": 111126
+        }
+      ]
+    },
+    {
+      "asset": "about",
+      "source": "about",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 977
+      },
+      "variants": [
+        {
+          "src": "/projects/veldan/about-480.webp",
+          "width": 480,
+          "height": 237,
+          "bytes": 6080
+        },
+        {
+          "src": "/projects/veldan/about-768.webp",
+          "width": 768,
+          "height": 380,
+          "bytes": 12496
+        },
+        {
+          "src": "/projects/veldan/about-1280.webp",
+          "width": 1280,
+          "height": 633,
+          "bytes": 27592
+        },
+        {
+          "src": "/projects/veldan/about-1920.webp",
+          "width": 1920,
+          "height": 950,
+          "bytes": 48430
+        }
+      ]
+    },
+    {
+      "asset": "contact",
+      "source": "contact",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1205
+      },
+      "variants": [
+        {
+          "src": "/projects/veldan/contact-480.webp",
+          "width": 480,
+          "height": 293,
+          "bytes": 11632
+        },
+        {
+          "src": "/projects/veldan/contact-768.webp",
+          "width": 768,
+          "height": 469,
+          "bytes": 23104
+        },
+        {
+          "src": "/projects/veldan/contact-1280.webp",
+          "width": 1280,
+          "height": 781,
+          "bytes": 48432
+        },
+        {
+          "src": "/projects/veldan/contact-1920.webp",
+          "width": 1920,
+          "height": 1171,
+          "bytes": 85312
+        }
+      ]
+    }
+  ]
+}

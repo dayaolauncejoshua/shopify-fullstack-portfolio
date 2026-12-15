@@ -1,0 +1,112 @@
+[
+  {
+    "slug": "shopify",
+    "library": "Simple Icons",
+    "version": "16.40.0",
+    "title": "Shopify",
+    "hex": "7AB55C",
+    "source": "https://www.shopify.com/brand-assets",
+    "guidelines": "https://www.shopify.com/brand-assets"
+  },
+  {
+    "slug": "html5",
+    "library": "Simple Icons",
+    "version": "16.40.0",
+    "title": "HTML5",
+    "hex": "E34F26",
+    "source": "https://www.w3.org/html/logo/"
+  },
+  {
+    "slug": "css",
+    "library": "Simple Icons",
+    "version": "16.40.0",
+    "title": "CSS",
+    "hex": "663399",
+    "source": "https://github.com/CSS-Next/logo.css/blob/bacc20878227204b283c68a6b935f8279e06b0cd/css.svg",
+    "guidelines": "https://github.com/CSS-Next/logo.css"
+  },
+  {
+    "slug": "javascript",
+    "library": "Simple Icons",
+    "version": "16.40.0",
+    "title": "JavaScript",
+    "hex": "F7DF1E",
+    "source": "https://github.com/voodootikigod/logo.js/blob/1544bdeed6d618a6cfe4f0650d04ab8d9cfa76d9/js.svg",
+    "license": {
+      "type": "MIT"
+    }
+  },
+  {
+    "slug": "typescript",
+    "library": "Simple Icons",
+    "version": "16.40.0",
+    "title": "TypeScript",
+    "hex": "3178C6",
+    "source": "https://www.typescriptlang.org/branding",
+    "guidelines": "https://www.typescriptlang.org/branding"
+  },
+  {
+    "slug": "react",
+    "library": "Simple Icons",
+    "version": "16.40.0",
+    "title": "React",
+    "hex": "61DAFB",
+    "source": "https://github.com/facebook/create-react-app/blob/282c03f9525fdf8061ffa1ec50dce89296d916bd/test/fixtures/relative-paths/src/logo.svg",
+    "aliases": {
+      "dup": [
+        {
+          "title": "React Native",
+          "source": "https://reactnative.dev"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "nodedotjs",
+    "library": "Simple Icons",
+    "version": "16.40.0",
+    "title": "Node.js",
+    "hex": "5FA04E",
+    "source": "https://nodejs.org/en/about/branding",
+    "guidelines": "https://nodejs.org/en/about/branding"
+  },
+  {
+    "slug": "postgresql",
+    "library": "Simple Icons",
+    "version": "16.40.0",
+    "title": "PostgreSQL",
+    "hex": "4169E1",
+    "source": "https://wiki.postgresql.org/wiki/Logo",
+    "guidelines": "https://www.postgresql.org/about/policies/trademarks/"
+  },
+  {
+    "slug": "tailwindcss",
+    "library": "Simple Icons",
+    "version": "16.40.0",
+    "title": "Tailwind CSS",
+    "hex": "06B6D4",
+    "source": "https://tailwindcss.com/brand",
+    "guidelines": "https://tailwindcss.com/brand"
+  },
+  {
+    "slug": "claudecode",
+    "library": "Lobe Icons",
+    "version": "1.107.0",
+    "source": "https://github.com/lobehub/lobe-icons",
+    "license": "MIT"
+  },
+  {
+    "slug": "codex",
+    "library": "Lobe Icons",
+    "version": "1.107.0",
+    "source": "https://github.com/lobehub/lobe-icons",
+    "license": "MIT"
+  },
+  {
+    "slug": "openai",
+    "library": "Lobe Icons",
+    "version": "1.107.0",
+    "source": "https://github.com/lobehub/lobe-icons",
+    "license": "MIT"
+  }
+]

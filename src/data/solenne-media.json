@@ -1,0 +1,44 @@
+{
+  "cover": {
+    "src": "/projects/solenne-living/cover-1212.webp",
+    "fullSrc": "/projects/solenne-living/cover-1212.webp",
+    "srcSet": "/projects/solenne-living/cover-480.webp 480w, /projects/solenne-living/cover-768.webp 768w, /projects/solenne-living/cover-1212.webp 1212w",
+    "width": 1212,
+    "height": 630
+  },
+  "hero": {
+    "src": "/projects/solenne-living/hero-1280.webp",
+    "fullSrc": "/projects/solenne-living/hero-1920.webp",
+    "srcSet": "/projects/solenne-living/hero-480.webp 480w, /projects/solenne-living/hero-768.webp 768w, /projects/solenne-living/hero-1280.webp 1280w, /projects/solenne-living/hero-1920.webp 1920w",
+    "width": 1920,
+    "height": 904
+  },
+  "homepage": {
+    "src": "/projects/solenne-living/homepage-1280.webp",
+    "fullSrc": "/projects/solenne-living/homepage-1920.webp",
+    "srcSet": "/projects/solenne-living/homepage-480.webp 480w, /projects/solenne-living/homepage-768.webp 768w, /projects/solenne-living/homepage-1280.webp 1280w, /projects/solenne-living/homepage-1920.webp 1920w",
+    "width": 1920,
+    "height": 5393
+  },
+  "collection": {
+    "src": "/projects/solenne-living/collection-1280.webp",
+    "fullSrc": "/projects/solenne-living/collection-1920.webp",
+    "srcSet": "/projects/solenne-living/collection-480.webp 480w, /projects/solenne-living/collection-768.webp 768w, /projects/solenne-living/collection-1280.webp 1280w, /projects/solenne-living/collection-1920.webp 1920w",
+    "width": 1920,
+    "height": 3511
+  },
+  "story": {
+    "src": "/projects/solenne-living/story-1280.webp",
+    "fullSrc": "/projects/solenne-living/story-1920.webp",
+    "srcSet": "/projects/solenne-living/story-480.webp 480w, /projects/solenne-living/story-768.webp 768w, /projects/solenne-living/story-1280.webp 1280w, /projects/solenne-living/story-1920.webp 1920w",
+    "width": 1920,
+    "height": 1870
+  },
+  "cart": {
+    "src": "/projects/solenne-living/cart-1280.webp",
+    "fullSrc": "/projects/solenne-living/cart-1920.webp",
+    "srcSet": "/projects/solenne-living/cart-480.webp 480w, /projects/solenne-living/cart-768.webp 768w, /projects/solenne-living/cart-1280.webp 1280w, /projects/solenne-living/cart-1920.webp 1920w",
+    "width": 1920,
+    "height": 2056
+  }
+}

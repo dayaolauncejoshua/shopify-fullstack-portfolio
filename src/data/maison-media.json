@@ -1,0 +1,51 @@
+{
+  "cover": {
+    "src": "/projects/maison-vera/cover-905.webp",
+    "fullSrc": "/projects/maison-vera/cover-905.webp",
+    "srcSet": "/projects/maison-vera/cover-480.webp 480w, /projects/maison-vera/cover-768.webp 768w, /projects/maison-vera/cover-905.webp 905w",
+    "width": 905,
+    "height": 900
+  },
+  "hero": {
+    "src": "/projects/maison-vera/hero-1280.webp",
+    "fullSrc": "/projects/maison-vera/hero-1920.webp",
+    "srcSet": "/projects/maison-vera/hero-480.webp 480w, /projects/maison-vera/hero-768.webp 768w, /projects/maison-vera/hero-1280.webp 1280w, /projects/maison-vera/hero-1920.webp 1920w",
+    "width": 1920,
+    "height": 1196
+  },
+  "collection": {
+    "src": "/projects/maison-vera/collection-1280.webp",
+    "fullSrc": "/projects/maison-vera/collection-1920.webp",
+    "srcSet": "/projects/maison-vera/collection-480.webp 480w, /projects/maison-vera/collection-768.webp 768w, /projects/maison-vera/collection-1280.webp 1280w, /projects/maison-vera/collection-1920.webp 1920w",
+    "width": 1920,
+    "height": 1410
+  },
+  "editorial": {
+    "src": "/projects/maison-vera/editorial-1280.webp",
+    "fullSrc": "/projects/maison-vera/editorial-1920.webp",
+    "srcSet": "/projects/maison-vera/editorial-480.webp 480w, /projects/maison-vera/editorial-768.webp 768w, /projects/maison-vera/editorial-1280.webp 1280w, /projects/maison-vera/editorial-1920.webp 1920w",
+    "width": 1920,
+    "height": 632
+  },
+  "about": {
+    "src": "/projects/maison-vera/about-1280.webp",
+    "fullSrc": "/projects/maison-vera/about-1920.webp",
+    "srcSet": "/projects/maison-vera/about-480.webp 480w, /projects/maison-vera/about-768.webp 768w, /projects/maison-vera/about-1280.webp 1280w, /projects/maison-vera/about-1920.webp 1920w",
+    "width": 1920,
+    "height": 757
+  },
+  "cart": {
+    "src": "/projects/maison-vera/cart-1280.webp",
+    "fullSrc": "/projects/maison-vera/cart-1920.webp",
+    "srcSet": "/projects/maison-vera/cart-480.webp 480w, /projects/maison-vera/cart-768.webp 768w, /projects/maison-vera/cart-1280.webp 1280w, /projects/maison-vera/cart-1920.webp 1920w",
+    "width": 1920,
+    "height": 850
+  },
+  "contact": {
+    "src": "/projects/maison-vera/contact-1280.webp",
+    "fullSrc": "/projects/maison-vera/contact-1920.webp",
+    "srcSet": "/projects/maison-vera/contact-480.webp 480w, /projects/maison-vera/contact-768.webp 768w, /projects/maison-vera/contact-1280.webp 1280w, /projects/maison-vera/contact-1920.webp 1920w",
+    "width": 1920,
+    "height": 772
+  }
+}

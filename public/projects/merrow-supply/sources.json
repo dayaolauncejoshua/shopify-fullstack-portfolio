@@ -1,0 +1,209 @@
+{
+  "description": "Four supplied Merrow Supply screenshots cropped to homepage, collection, approach and support views. The complete open guide panel is retained. Repeated footer content is omitted where practical; larger links open the selected crop. Authored imagery and colors are unchanged.",
+  "sources": [
+    {
+      "key": "homepage",
+      "file": "merrowsupply.com_.png",
+      "sha256": "fa48fcfc246bcdc3f7b1b4212d2c47b6d869bb2df6cf930d711bf4c0c2512db0",
+      "width": 1975,
+      "height": 4242
+    },
+    {
+      "key": "collection",
+      "file": "merrowsupply.com_collections_all.png",
+      "sha256": "3726ed87542c43345d081e90821747d974fd1cb79ea68d4d539bf9682a66e26f",
+      "width": 1975,
+      "height": 2708
+    },
+    {
+      "key": "about",
+      "file": "merrowsupply.com_pages_about.png",
+      "sha256": "7de55754800dbf3cf07fd064eab1a3eddd2d8a374edd66cd71e11ce3af257377",
+      "width": 1975,
+      "height": 2720
+    },
+    {
+      "key": "contact",
+      "file": "merrowsupply.com_pages_contact.png",
+      "sha256": "820f2553d99f77ed7785ecaae04d56859672f63c6bbf6dfbe411274ddd50a5e7",
+      "width": 1975,
+      "height": 1556
+    }
+  ],
+  "assets": [
+    {
+      "asset": "cover",
+      "source": "homepage",
+      "crop": {
+        "left": 1060,
+        "top": 180,
+        "width": 875,
+        "height": 672
+      },
+      "variants": [
+        {
+          "src": "/projects/merrow-supply/cover-480.webp",
+          "width": 480,
+          "height": 369,
+          "bytes": 23414
+        },
+        {
+          "src": "/projects/merrow-supply/cover-768.webp",
+          "width": 768,
+          "height": 590,
+          "bytes": 55104
+        },
+        {
+          "src": "/projects/merrow-supply/cover-875.webp",
+          "width": 875,
+          "height": 672,
+          "bytes": 76552
+        }
+      ]
+    },
+    {
+      "asset": "hero",
+      "source": "homepage",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 980
+      },
+      "variants": [
+        {
+          "src": "/projects/merrow-supply/hero-480.webp",
+          "width": 480,
+          "height": 238,
+          "bytes": 12592
+        },
+        {
+          "src": "/projects/merrow-supply/hero-768.webp",
+          "width": 768,
+          "height": 381,
+          "bytes": 26278
+        },
+        {
+          "src": "/projects/merrow-supply/hero-1280.webp",
+          "width": 1280,
+          "height": 635,
+          "bytes": 60242
+        },
+        {
+          "src": "/projects/merrow-supply/hero-1920.webp",
+          "width": 1920,
+          "height": 953,
+          "bytes": 119872
+        }
+      ]
+    },
+    {
+      "asset": "collection",
+      "source": "collection",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 970
+      },
+      "variants": [
+        {
+          "src": "/projects/merrow-supply/collection-480.webp",
+          "width": 480,
+          "height": 236,
+          "bytes": 8094
+        },
+        {
+          "src": "/projects/merrow-supply/collection-768.webp",
+          "width": 768,
+          "height": 377,
+          "bytes": 14552
+        },
+        {
+          "src": "/projects/merrow-supply/collection-1280.webp",
+          "width": 1280,
+          "height": 629,
+          "bytes": 31676
+        },
+        {
+          "src": "/projects/merrow-supply/collection-1920.webp",
+          "width": 1920,
+          "height": 943,
+          "bytes": 58042
+        }
+      ]
+    },
+    {
+      "asset": "about",
+      "source": "about",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1410
+      },
+      "variants": [
+        {
+          "src": "/projects/merrow-supply/about-480.webp",
+          "width": 480,
+          "height": 343,
+          "bytes": 19822
+        },
+        {
+          "src": "/projects/merrow-supply/about-768.webp",
+          "width": 768,
+          "height": 548,
+          "bytes": 44480
+        },
+        {
+          "src": "/projects/merrow-supply/about-1280.webp",
+          "width": 1280,
+          "height": 914,
+          "bytes": 105248
+        },
+        {
+          "src": "/projects/merrow-supply/about-1920.webp",
+          "width": 1920,
+          "height": 1371,
+          "bytes": 201720
+        }
+      ]
+    },
+    {
+      "asset": "contact",
+      "source": "contact",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1130
+      },
+      "variants": [
+        {
+          "src": "/projects/merrow-supply/contact-480.webp",
+          "width": 480,
+          "height": 275,
+          "bytes": 10818
+        },
+        {
+          "src": "/projects/merrow-supply/contact-768.webp",
+          "width": 768,
+          "height": 439,
+          "bytes": 22338
+        },
+        {
+          "src": "/projects/merrow-supply/contact-1280.webp",
+          "width": 1280,
+          "height": 732,
+          "bytes": 53230
+        },
+        {
+          "src": "/projects/merrow-supply/contact-1920.webp",
+          "width": 1920,
+          "height": 1099,
+          "bytes": 94164
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "cover": {
+    "src": "/projects/montreal-peptides/cover-1280.webp",
+    "fullSrc": "/projects/montreal-peptides/cover-1600.webp",
+    "srcSet": "/projects/montreal-peptides/cover-480.webp 480w, /projects/montreal-peptides/cover-768.webp 768w, /projects/montreal-peptides/cover-1280.webp 1280w, /projects/montreal-peptides/cover-1600.webp 1600w",
+    "width": 1600,
+    "height": 941
+  },
+  "hero": {
+    "src": "/projects/montreal-peptides/hero-1280.webp",
+    "fullSrc": "/projects/montreal-peptides/hero-1600.webp",
+    "srcSet": "/projects/montreal-peptides/hero-480.webp 480w, /projects/montreal-peptides/hero-768.webp 768w, /projects/montreal-peptides/hero-1280.webp 1280w, /projects/montreal-peptides/hero-1600.webp 1600w",
+    "width": 1600,
+    "height": 941
+  },
+  "calculator": {
+    "src": "/projects/montreal-peptides/calculator-1280.webp",
+    "fullSrc": "/projects/montreal-peptides/calculator-1600.webp",
+    "srcSet": "/projects/montreal-peptides/calculator-480.webp 480w, /projects/montreal-peptides/calculator-768.webp 768w, /projects/montreal-peptides/calculator-1280.webp 1280w, /projects/montreal-peptides/calculator-1600.webp 1600w",
+    "width": 1600,
+    "height": 1092
+  },
+  "contact": {
+    "src": "/projects/montreal-peptides/contact-1280.webp",
+    "fullSrc": "/projects/montreal-peptides/contact-1600.webp",
+    "srcSet": "/projects/montreal-peptides/contact-480.webp 480w, /projects/montreal-peptides/contact-768.webp 768w, /projects/montreal-peptides/contact-1280.webp 1280w, /projects/montreal-peptides/contact-1600.webp 1600w",
+    "width": 1600,
+    "height": 1219
+  },
+  "product": {
+    "src": "/projects/montreal-peptides/product-1280.webp",
+    "fullSrc": "/projects/montreal-peptides/product-1600.webp",
+    "srcSet": "/projects/montreal-peptides/product-480.webp 480w, /projects/montreal-peptides/product-768.webp 768w, /projects/montreal-peptides/product-1280.webp 1280w, /projects/montreal-peptides/product-1600.webp 1600w",
+    "width": 1600,
+    "height": 1502
+  },
+  "cart": {
+    "src": "/projects/montreal-peptides/cart-1280.webp",
+    "fullSrc": "/projects/montreal-peptides/cart-1600.webp",
+    "srcSet": "/projects/montreal-peptides/cart-480.webp 480w, /projects/montreal-peptides/cart-768.webp 768w, /projects/montreal-peptides/cart-1280.webp 1280w, /projects/montreal-peptides/cart-1600.webp 1600w",
+    "width": 1600,
+    "height": 1356
+  },
+  "collection": {
+    "src": "/projects/montreal-peptides/collection-1280.webp",
+    "fullSrc": "/projects/montreal-peptides/collection-1600.webp",
+    "srcSet": "/projects/montreal-peptides/collection-480.webp 480w, /projects/montreal-peptides/collection-768.webp 768w, /projects/montreal-peptides/collection-1280.webp 1280w, /projects/montreal-peptides/collection-1600.webp 1600w",
+    "width": 1600,
+    "height": 680
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "cover": {
+    "src": "/projects/issue-no/cover-800.webp",
+    "fullSrc": "/projects/issue-no/cover-800.webp",
+    "srcSet": "/projects/issue-no/cover-480.webp 480w, /projects/issue-no/cover-768.webp 768w, /projects/issue-no/cover-800.webp 800w",
+    "width": 800,
+    "height": 680
+  },
+  "hero": {
+    "src": "/projects/issue-no/hero-1280.webp",
+    "fullSrc": "/projects/issue-no/hero-1600.webp",
+    "srcSet": "/projects/issue-no/hero-480.webp 480w, /projects/issue-no/hero-768.webp 768w, /projects/issue-no/hero-1280.webp 1280w, /projects/issue-no/hero-1600.webp 1600w",
+    "width": 1600,
+    "height": 1272
+  },
+  "editorial": {
+    "src": "/projects/issue-no/editorial-1280.webp",
+    "fullSrc": "/projects/issue-no/editorial-1600.webp",
+    "srcSet": "/projects/issue-no/editorial-480.webp 480w, /projects/issue-no/editorial-768.webp 768w, /projects/issue-no/editorial-1280.webp 1280w, /projects/issue-no/editorial-1600.webp 1600w",
+    "width": 1600,
+    "height": 1121
+  },
+  "approach": {
+    "src": "/projects/issue-no/approach-1280.webp",
+    "fullSrc": "/projects/issue-no/approach-1600.webp",
+    "srcSet": "/projects/issue-no/approach-480.webp 480w, /projects/issue-no/approach-768.webp 768w, /projects/issue-no/approach-1280.webp 1280w, /projects/issue-no/approach-1600.webp 1600w",
+    "width": 1600,
+    "height": 467
+  },
+  "texture": {
+    "src": "/projects/issue-no/texture-1280.webp",
+    "fullSrc": "/projects/issue-no/texture-1600.webp",
+    "srcSet": "/projects/issue-no/texture-480.webp 480w, /projects/issue-no/texture-768.webp 768w, /projects/issue-no/texture-1280.webp 1280w, /projects/issue-no/texture-1600.webp 1600w",
+    "width": 1600,
+    "height": 1145
+  },
+  "purchase": {
+    "src": "/projects/issue-no/purchase-1280.webp",
+    "fullSrc": "/projects/issue-no/purchase-1600.webp",
+    "srcSet": "/projects/issue-no/purchase-480.webp 480w, /projects/issue-no/purchase-768.webp 768w, /projects/issue-no/purchase-1280.webp 1280w, /projects/issue-no/purchase-1600.webp 1600w",
+    "width": 1600,
+    "height": 1134
+  },
+  "field": {
+    "src": "/projects/issue-no/field-1280.webp",
+    "fullSrc": "/projects/issue-no/field-1600.webp",
+    "srcSet": "/projects/issue-no/field-480.webp 480w, /projects/issue-no/field-768.webp 768w, /projects/issue-no/field-1280.webp 1280w, /projects/issue-no/field-1600.webp 1600w",
+    "width": 1600,
+    "height": 1096
+  },
+  "faq": {
+    "src": "/projects/issue-no/faq-1280.webp",
+    "fullSrc": "/projects/issue-no/faq-1600.webp",
+    "srcSet": "/projects/issue-no/faq-480.webp 480w, /projects/issue-no/faq-768.webp 768w, /projects/issue-no/faq-1280.webp 1280w, /projects/issue-no/faq-1600.webp 1600w",
+    "width": 1600,
+    "height": 1130
+  },
+  "cart": {
+    "src": "/projects/issue-no/cart-1280.webp",
+    "fullSrc": "/projects/issue-no/cart-1600.webp",
+    "srcSet": "/projects/issue-no/cart-480.webp 480w, /projects/issue-no/cart-768.webp 768w, /projects/issue-no/cart-1280.webp 1280w, /projects/issue-no/cart-1600.webp 1600w",
+    "width": 1600,
+    "height": 1207
+  }
+}

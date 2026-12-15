@@ -1,0 +1,44 @@
+{
+  "cover": {
+    "src": "/projects/aven-and-co/cover-815.webp",
+    "fullSrc": "/projects/aven-and-co/cover-815.webp",
+    "srcSet": "/projects/aven-and-co/cover-480.webp 480w, /projects/aven-and-co/cover-768.webp 768w, /projects/aven-and-co/cover-815.webp 815w",
+    "width": 815,
+    "height": 680
+  },
+  "hero": {
+    "src": "/projects/aven-and-co/hero-1280.webp",
+    "fullSrc": "/projects/aven-and-co/hero-1920.webp",
+    "srcSet": "/projects/aven-and-co/hero-480.webp 480w, /projects/aven-and-co/hero-768.webp 768w, /projects/aven-and-co/hero-1280.webp 1280w, /projects/aven-and-co/hero-1920.webp 1920w",
+    "width": 1920,
+    "height": 1201
+  },
+  "collection": {
+    "src": "/projects/aven-and-co/collection-1280.webp",
+    "fullSrc": "/projects/aven-and-co/collection-1920.webp",
+    "srcSet": "/projects/aven-and-co/collection-480.webp 480w, /projects/aven-and-co/collection-768.webp 768w, /projects/aven-and-co/collection-1280.webp 1280w, /projects/aven-and-co/collection-1920.webp 1920w",
+    "width": 1920,
+    "height": 1050
+  },
+  "editorial": {
+    "src": "/projects/aven-and-co/editorial-1280.webp",
+    "fullSrc": "/projects/aven-and-co/editorial-1700.webp",
+    "srcSet": "/projects/aven-and-co/editorial-480.webp 480w, /projects/aven-and-co/editorial-768.webp 768w, /projects/aven-and-co/editorial-1280.webp 1280w, /projects/aven-and-co/editorial-1700.webp 1700w",
+    "width": 1700,
+    "height": 1365
+  },
+  "spotlight": {
+    "src": "/projects/aven-and-co/spotlight-1280.webp",
+    "fullSrc": "/projects/aven-and-co/spotlight-1875.webp",
+    "srcSet": "/projects/aven-and-co/spotlight-480.webp 480w, /projects/aven-and-co/spotlight-768.webp 768w, /projects/aven-and-co/spotlight-1280.webp 1280w, /projects/aven-and-co/spotlight-1875.webp 1875w",
+    "width": 1875,
+    "height": 760
+  },
+  "cart": {
+    "src": "/projects/aven-and-co/cart-1280.webp",
+    "fullSrc": "/projects/aven-and-co/cart-1920.webp",
+    "srcSet": "/projects/aven-and-co/cart-480.webp 480w, /projects/aven-and-co/cart-768.webp 768w, /projects/aven-and-co/cart-1280.webp 1280w, /projects/aven-and-co/cart-1920.webp 1920w",
+    "width": 1920,
+    "height": 1019
+  }
+}

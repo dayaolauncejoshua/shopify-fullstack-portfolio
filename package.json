@@ -1,0 +1,45 @@
+{
+  "name": "launce-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1",
+    "check": "astro check",
+    "build": "astro build",
+    "preview": "astro preview --host 127.0.0.1",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "test:overhaul": "node tests/overhaul.browser.mjs",
+    "test:physics": "node tests/field.browser.mjs",
+    "test:scroll": "node tests/scroll.browser.mjs",
+    "test:refinement": "node tests/refinement.browser.mjs",
+    "test:romy": "node tests/romy.browser.mjs",
+    "test:sce": "node tests/sce.browser.mjs",
+    "test:media": "node tests/project-media.browser.mjs",
+    "test:journey": "node tests/journey.browser.mjs",
+    "test:loader": "node tests/loader.browser.mjs",
+    "test:hover": "node tests/project-hover.browser.mjs",
+    "test:theme": "node tests/theme.browser.mjs"
+  },
+  "dependencies": {
+    "@astrojs/react": "7.1.10",
+    "@fontsource-variable/dm-sans": "5.3.1",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "astro": "7.5.1",
+    "gsap": "3.15.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
+    "playwright": "1.66.0",
+    "typescript": "6.0.3"
+  }
+}

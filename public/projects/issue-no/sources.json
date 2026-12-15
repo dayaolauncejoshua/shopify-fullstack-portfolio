@@ -1,0 +1,339 @@
+{
+  "description": "Two supplied ISSUE NO. screenshots divided into homepage opening, editorial, approach, texture, purchase interface, field notes, details/FAQ and shopping bag with its complete captured guide panel. Repeated footers are omitted; larger links open each selected crop. Original imagery, text and colors are unchanged. Captured purchase/subscription UI does not establish tested subscription functionality.",
+  "sources": [
+    {
+      "key": "homepage",
+      "file": "theissueno.com_ (1).png",
+      "sha256": "e113286b90056f3322efc82f9f54f8131a56e7825e4ab05f704d244c3e4e4e95",
+      "width": 1600,
+      "height": 8020
+    },
+    {
+      "key": "cart",
+      "file": "theissueno.com_cart_country=CA.png",
+      "sha256": "227eaeca202222d9be974e420365ad1a91ed1a02190c5af3263647932e4e60f6",
+      "width": 1600,
+      "height": 1553
+    }
+  ],
+  "assets": [
+    {
+      "asset": "cover",
+      "source": "homepage",
+      "crop": {
+        "left": 0,
+        "top": 4005,
+        "width": 800,
+        "height": 680
+      },
+      "variants": [
+        {
+          "src": "/projects/issue-no/cover-480.webp",
+          "width": 480,
+          "height": 408,
+          "bytes": 20950
+        },
+        {
+          "src": "/projects/issue-no/cover-768.webp",
+          "width": 768,
+          "height": 653,
+          "bytes": 40172
+        },
+        {
+          "src": "/projects/issue-no/cover-800.webp",
+          "width": 800,
+          "height": 680,
+          "bytes": 42546
+        }
+      ]
+    },
+    {
+      "asset": "hero",
+      "source": "homepage",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1600,
+        "height": 1272
+      },
+      "variants": [
+        {
+          "src": "/projects/issue-no/hero-480.webp",
+          "width": 480,
+          "height": 382,
+          "bytes": 29604
+        },
+        {
+          "src": "/projects/issue-no/hero-768.webp",
+          "width": 768,
+          "height": 611,
+          "bytes": 66964
+        },
+        {
+          "src": "/projects/issue-no/hero-1280.webp",
+          "width": 1280,
+          "height": 1018,
+          "bytes": 155560
+        },
+        {
+          "src": "/projects/issue-no/hero-1600.webp",
+          "width": 1600,
+          "height": 1272,
+          "bytes": 209252
+        }
+      ]
+    },
+    {
+      "asset": "editorial",
+      "source": "homepage",
+      "crop": {
+        "left": 0,
+        "top": 1272,
+        "width": 1600,
+        "height": 1121
+      },
+      "variants": [
+        {
+          "src": "/projects/issue-no/editorial-480.webp",
+          "width": 480,
+          "height": 336,
+          "bytes": 13462
+        },
+        {
+          "src": "/projects/issue-no/editorial-768.webp",
+          "width": 768,
+          "height": 538,
+          "bytes": 26174
+        },
+        {
+          "src": "/projects/issue-no/editorial-1280.webp",
+          "width": 1280,
+          "height": 897,
+          "bytes": 51504
+        },
+        {
+          "src": "/projects/issue-no/editorial-1600.webp",
+          "width": 1600,
+          "height": 1121,
+          "bytes": 67672
+        }
+      ]
+    },
+    {
+      "asset": "approach",
+      "source": "homepage",
+      "crop": {
+        "left": 0,
+        "top": 2393,
+        "width": 1600,
+        "height": 467
+      },
+      "variants": [
+        {
+          "src": "/projects/issue-no/approach-480.webp",
+          "width": 480,
+          "height": 140,
+          "bytes": 4736
+        },
+        {
+          "src": "/projects/issue-no/approach-768.webp",
+          "width": 768,
+          "height": 224,
+          "bytes": 9940
+        },
+        {
+          "src": "/projects/issue-no/approach-1280.webp",
+          "width": 1280,
+          "height": 374,
+          "bytes": 21304
+        },
+        {
+          "src": "/projects/issue-no/approach-1600.webp",
+          "width": 1600,
+          "height": 467,
+          "bytes": 27906
+        }
+      ]
+    },
+    {
+      "asset": "texture",
+      "source": "homepage",
+      "crop": {
+        "left": 0,
+        "top": 2860,
+        "width": 1600,
+        "height": 1145
+      },
+      "variants": [
+        {
+          "src": "/projects/issue-no/texture-480.webp",
+          "width": 480,
+          "height": 344,
+          "bytes": 26514
+        },
+        {
+          "src": "/projects/issue-no/texture-768.webp",
+          "width": 768,
+          "height": 550,
+          "bytes": 64400
+        },
+        {
+          "src": "/projects/issue-no/texture-1280.webp",
+          "width": 1280,
+          "height": 916,
+          "bytes": 132114
+        },
+        {
+          "src": "/projects/issue-no/texture-1600.webp",
+          "width": 1600,
+          "height": 1145,
+          "bytes": 173738
+        }
+      ]
+    },
+    {
+      "asset": "purchase",
+      "source": "homepage",
+      "crop": {
+        "left": 0,
+        "top": 4005,
+        "width": 1600,
+        "height": 1134
+      },
+      "variants": [
+        {
+          "src": "/projects/issue-no/purchase-480.webp",
+          "width": 480,
+          "height": 340,
+          "bytes": 16128
+        },
+        {
+          "src": "/projects/issue-no/purchase-768.webp",
+          "width": 768,
+          "height": 544,
+          "bytes": 34774
+        },
+        {
+          "src": "/projects/issue-no/purchase-1280.webp",
+          "width": 1280,
+          "height": 907,
+          "bytes": 78890
+        },
+        {
+          "src": "/projects/issue-no/purchase-1600.webp",
+          "width": 1600,
+          "height": 1134,
+          "bytes": 102284
+        }
+      ]
+    },
+    {
+      "asset": "field",
+      "source": "homepage",
+      "crop": {
+        "left": 0,
+        "top": 5139,
+        "width": 1600,
+        "height": 1096
+      },
+      "variants": [
+        {
+          "src": "/projects/issue-no/field-480.webp",
+          "width": 480,
+          "height": 329,
+          "bytes": 13986
+        },
+        {
+          "src": "/projects/issue-no/field-768.webp",
+          "width": 768,
+          "height": 526,
+          "bytes": 28066
+        },
+        {
+          "src": "/projects/issue-no/field-1280.webp",
+          "width": 1280,
+          "height": 877,
+          "bytes": 58612
+        },
+        {
+          "src": "/projects/issue-no/field-1600.webp",
+          "width": 1600,
+          "height": 1096,
+          "bytes": 79630
+        }
+      ]
+    },
+    {
+      "asset": "faq",
+      "source": "homepage",
+      "crop": {
+        "left": 0,
+        "top": 6235,
+        "width": 1600,
+        "height": 1130
+      },
+      "variants": [
+        {
+          "src": "/projects/issue-no/faq-480.webp",
+          "width": 480,
+          "height": 339,
+          "bytes": 8962
+        },
+        {
+          "src": "/projects/issue-no/faq-768.webp",
+          "width": 768,
+          "height": 542,
+          "bytes": 19800
+        },
+        {
+          "src": "/projects/issue-no/faq-1280.webp",
+          "width": 1280,
+          "height": 904,
+          "bytes": 42906
+        },
+        {
+          "src": "/projects/issue-no/faq-1600.webp",
+          "width": 1600,
+          "height": 1130,
+          "bytes": 57800
+        }
+      ]
+    },
+    {
+      "asset": "cart",
+      "source": "cart",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1600,
+        "height": 1207
+      },
+      "variants": [
+        {
+          "src": "/projects/issue-no/cart-480.webp",
+          "width": 480,
+          "height": 362,
+          "bytes": 11194
+        },
+        {
+          "src": "/projects/issue-no/cart-768.webp",
+          "width": 768,
+          "height": 579,
+          "bytes": 23230
+        },
+        {
+          "src": "/projects/issue-no/cart-1280.webp",
+          "width": 1280,
+          "height": 966,
+          "bytes": 49308
+        },
+        {
+          "src": "/projects/issue-no/cart-1600.webp",
+          "width": 1600,
+          "height": 1207,
+          "bytes": 64016
+        }
+      ]
+    }
+  ]
+}

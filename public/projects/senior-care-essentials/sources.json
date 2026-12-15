@@ -1,0 +1,381 @@
+{
+  "description": "User-supplied storefront captures. Identity/address regions are permanently erased before generating every image variant. Homepage blank trailing space is cropped. Amounts reflect supplied captures, not a current pricing claim.",
+  "redactionColor": "#2c2f39",
+  "sources": [
+    {
+      "key": "homepage",
+      "file": "seniorcareessentials.com.au_.png",
+      "sha256": "70acf8bf9ddf0de6bfeb3cc10890e02dd5f178963a9a452d985f23e1843519c0",
+      "width": 1975,
+      "height": 7272,
+      "redactions": []
+    },
+    {
+      "key": "product",
+      "file": "seniorcareessentials.com.au_products_tagger-personal-alarm.png",
+      "sha256": "476339d6938b04299f387f189c8aecaa130056a93ebb3d66761b411a77f26151",
+      "width": 1975,
+      "height": 1218,
+      "redactions": []
+    },
+    {
+      "key": "contact",
+      "file": "seniorcareessentials.com.au_pages_contact.png",
+      "sha256": "bc85f37eb96dc2f307d4cb4deeae210718db6a6abfe5ece325e7ff3741e5f127",
+      "width": 1975,
+      "height": 1218,
+      "redactions": []
+    },
+    {
+      "key": "subscriptions-admin",
+      "file": "seniorcareessentials.com.au_ - contact or plan.png",
+      "sha256": "d4da1d7b455bb3955aaaadd251b192f0af44467132eab8f1619d981ff982b44b",
+      "width": 1361,
+      "height": 901,
+      "redactions": [
+        {
+          "left": 160,
+          "top": 57,
+          "width": 130,
+          "height": 20,
+          "reason": "staff identity"
+        },
+        {
+          "left": 163,
+          "top": 499,
+          "width": 130,
+          "height": 20,
+          "reason": "staff identity"
+        }
+      ]
+    },
+    {
+      "key": "checkout-annual",
+      "file": "SCE checkout annual.png",
+      "sha256": "09789a28543f95df443f1da92175f55f02155654959c87afcf4172603718e1aa",
+      "width": 1397,
+      "height": 1300,
+      "redactions": [
+        {
+          "left": 220,
+          "top": 307,
+          "width": 220,
+          "height": 35,
+          "reason": "account identity"
+        },
+        {
+          "left": 275,
+          "top": 412,
+          "width": 260,
+          "height": 38,
+          "reason": "shipping identity and address"
+        },
+        {
+          "left": 275,
+          "top": 503,
+          "width": 260,
+          "height": 39,
+          "reason": "shipping identity and address"
+        },
+        {
+          "left": 229,
+          "top": 1028,
+          "width": 140,
+          "height": 20,
+          "reason": "cardholder identity"
+        }
+      ]
+    },
+    {
+      "key": "checkout-monthly",
+      "file": "SCE checkout monthly.png",
+      "sha256": "24164dea7b5eaaa12e6258694dbde7103f00cd6e3016a5cb32618d2ad147cd4b",
+      "width": 1895,
+      "height": 1302,
+      "redactions": [
+        {
+          "left": 470,
+          "top": 305,
+          "width": 220,
+          "height": 36,
+          "reason": "account identity"
+        },
+        {
+          "left": 526,
+          "top": 411,
+          "width": 260,
+          "height": 39,
+          "reason": "shipping identity and address"
+        },
+        {
+          "left": 526,
+          "top": 503,
+          "width": 260,
+          "height": 39,
+          "reason": "shipping identity and address"
+        },
+        {
+          "left": 480,
+          "top": 1027,
+          "width": 140,
+          "height": 20,
+          "reason": "cardholder identity"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset": "cover",
+      "source": "homepage",
+      "crop": {
+        "left": 220,
+        "top": 0,
+        "width": 1535,
+        "height": 1280
+      },
+      "variants": [
+        {
+          "src": "/projects/senior-care-essentials/cover-480.webp",
+          "width": 480,
+          "height": 400,
+          "bytes": 23640
+        },
+        {
+          "src": "/projects/senior-care-essentials/cover-768.webp",
+          "width": 768,
+          "height": 640,
+          "bytes": 47892
+        },
+        {
+          "src": "/projects/senior-care-essentials/cover-1280.webp",
+          "width": 1280,
+          "height": 1067,
+          "bytes": 92040
+        },
+        {
+          "src": "/projects/senior-care-essentials/cover-1535.webp",
+          "width": 1535,
+          "height": 1280,
+          "bytes": 113348
+        }
+      ]
+    },
+    {
+      "asset": "hero",
+      "source": "homepage",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1220
+      },
+      "variants": [
+        {
+          "src": "/projects/senior-care-essentials/hero-480.webp",
+          "width": 480,
+          "height": 297,
+          "bytes": 16104
+        },
+        {
+          "src": "/projects/senior-care-essentials/hero-768.webp",
+          "width": 768,
+          "height": 474,
+          "bytes": 33906
+        },
+        {
+          "src": "/projects/senior-care-essentials/hero-1280.webp",
+          "width": 1280,
+          "height": 791,
+          "bytes": 68086
+        },
+        {
+          "src": "/projects/senior-care-essentials/hero-1920.webp",
+          "width": 1920,
+          "height": 1186,
+          "bytes": 112538
+        }
+      ]
+    },
+    {
+      "asset": "product",
+      "source": "product",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1218
+      },
+      "variants": [
+        {
+          "src": "/projects/senior-care-essentials/product-480.webp",
+          "width": 480,
+          "height": 296,
+          "bytes": 11044
+        },
+        {
+          "src": "/projects/senior-care-essentials/product-768.webp",
+          "width": 768,
+          "height": 474,
+          "bytes": 22724
+        },
+        {
+          "src": "/projects/senior-care-essentials/product-1280.webp",
+          "width": 1280,
+          "height": 789,
+          "bytes": 46448
+        },
+        {
+          "src": "/projects/senior-care-essentials/product-1920.webp",
+          "width": 1920,
+          "height": 1184,
+          "bytes": 76866
+        }
+      ]
+    },
+    {
+      "asset": "contact",
+      "source": "contact",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1218
+      },
+      "variants": [
+        {
+          "src": "/projects/senior-care-essentials/contact-480.webp",
+          "width": 480,
+          "height": 296,
+          "bytes": 15032
+        },
+        {
+          "src": "/projects/senior-care-essentials/contact-768.webp",
+          "width": 768,
+          "height": 474,
+          "bytes": 31458
+        },
+        {
+          "src": "/projects/senior-care-essentials/contact-1280.webp",
+          "width": 1280,
+          "height": 789,
+          "bytes": 62726
+        },
+        {
+          "src": "/projects/senior-care-essentials/contact-1920.webp",
+          "width": 1920,
+          "height": 1184,
+          "bytes": 101358
+        }
+      ]
+    },
+    {
+      "asset": "subscriptions-admin",
+      "source": "subscriptions-admin",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1361,
+        "height": 901
+      },
+      "variants": [
+        {
+          "src": "/projects/senior-care-essentials/subscriptions-admin-480.webp",
+          "width": 480,
+          "height": 318,
+          "bytes": 10092
+        },
+        {
+          "src": "/projects/senior-care-essentials/subscriptions-admin-768.webp",
+          "width": 768,
+          "height": 508,
+          "bytes": 21080
+        },
+        {
+          "src": "/projects/senior-care-essentials/subscriptions-admin-1280.webp",
+          "width": 1280,
+          "height": 847,
+          "bytes": 47788
+        },
+        {
+          "src": "/projects/senior-care-essentials/subscriptions-admin-1361.webp",
+          "width": 1361,
+          "height": 901,
+          "bytes": 51644
+        }
+      ]
+    },
+    {
+      "asset": "checkout-annual",
+      "source": "checkout-annual",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1397,
+        "height": 1300
+      },
+      "variants": [
+        {
+          "src": "/projects/senior-care-essentials/checkout-annual-480.webp",
+          "width": 480,
+          "height": 447,
+          "bytes": 11130
+        },
+        {
+          "src": "/projects/senior-care-essentials/checkout-annual-768.webp",
+          "width": 768,
+          "height": 715,
+          "bytes": 26164
+        },
+        {
+          "src": "/projects/senior-care-essentials/checkout-annual-1280.webp",
+          "width": 1280,
+          "height": 1191,
+          "bytes": 58122
+        },
+        {
+          "src": "/projects/senior-care-essentials/checkout-annual-1397.webp",
+          "width": 1397,
+          "height": 1300,
+          "bytes": 65618
+        }
+      ]
+    },
+    {
+      "asset": "checkout-monthly",
+      "source": "checkout-monthly",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1895,
+        "height": 1302
+      },
+      "variants": [
+        {
+          "src": "/projects/senior-care-essentials/checkout-monthly-480.webp",
+          "width": 480,
+          "height": 330,
+          "bytes": 7038
+        },
+        {
+          "src": "/projects/senior-care-essentials/checkout-monthly-768.webp",
+          "width": 768,
+          "height": 528,
+          "bytes": 15618
+        },
+        {
+          "src": "/projects/senior-care-essentials/checkout-monthly-1280.webp",
+          "width": 1280,
+          "height": 879,
+          "bytes": 36934
+        },
+        {
+          "src": "/projects/senior-care-essentials/checkout-monthly-1895.webp",
+          "width": 1895,
+          "height": 1302,
+          "bytes": 65854
+        }
+      ]
+    }
+  ]
+}

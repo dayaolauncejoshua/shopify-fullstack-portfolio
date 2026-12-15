@@ -1,0 +1,24 @@
+---
+import type { Project } from '../data/projects';
+interface Props { project: Project; large?: boolean; }
+const { project, large = false } = Astro.props;
+const image = large ? project.media[0] : project.preview ?? project.media[0];
+const hasImage = image?.type === 'image';
+---
+<div class:list={['project-poster', `tone-${project.tone}`, { 'poster-large': large, 'has-project-media': hasImage }]}
+  data-header-tone={image?.headerTone}
+  style={hasImage ? `--image-ratio:${image.width}/${image.height}` : undefined}>
+  <div class="poster-pointer"><div class="poster-visual">
+  {hasImage ? (
+    <img src={image.src} srcset={image.srcSet} sizes={large ? '90vw' : '(min-width: 701px) 46vw, 90vw'} alt={image.alt} width={image.width} height={image.height} loading={large ? 'eager' : 'lazy'} fetchpriority={large ? 'high' : 'auto'} decoding="async" />
+  ) : null}
+  </div></div>
+  {!hasImage && (
+    <>
+      <div class="poster-top mono" aria-hidden="true"><span>{project.category === 'Commerce' ? 'Commerce / Selected development' : 'Systems / Application development'}</span><span>LD /</span></div>
+      <div class="poster-copy" aria-hidden="true"><div class="poster-title">{project.shortTitle}</div>
+      <div class="poster-detail">{project.slug === 'lead-automation' ? 'INQUIRY / CONVERSATION / ACTION' : project.slug === 'senior-care-essentials' ? 'A purchase. An ongoing connection.' : project.slug === 'romy' ? 'An editorial approach to commerce.' : project.category === 'Applications' ? 'A workflow becomes a possibility.' : 'Considered, down to the details.'}</div></div>
+      <span class="poster-registration" aria-hidden="true">+</span>
+    </>
+  )}
+</div>

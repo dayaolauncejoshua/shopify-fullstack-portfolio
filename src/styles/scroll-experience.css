@@ -1,0 +1,100 @@
+/* Shared label scale. These rules supersede the earlier miniature metadata. */
+:root {
+  --type-label: clamp(14px, .9vw, 22px);
+  --type-label-small: clamp(12px, .72vw, 18px);
+  --type-project-label: clamp(16px, 1vw, 24px);
+}
+.mono { font-size: var(--type-label); font-weight: 500; line-height: 1.5; }
+.hero-discipline, .hero-bottom > .mono, .section-top,
+.experience-entry p.mono, .index-heading .mono, .footer-bottom {
+  font-size: var(--type-label); font-weight: 500;
+}
+.project-meta { gap: 8px 20px; margin-top: 24px; align-items: baseline; color: var(--ink); }
+.project-meta .mono {
+  font-family: var(--font-sans); font-size: var(--type-project-label);
+  font-weight: 600; letter-spacing: -.015em;
+}
+.project-meta .mono:last-child {
+  font-size: var(--type-label-small); font-weight: 500; color: var(--muted);
+  max-width: 76%; text-align: right;
+}
+.project-scope { font-size: clamp(16px, 1vw, 24px); font-weight: 500; }
+.poster-top { font-size: var(--type-label-small); font-weight: 500; }
+.poster-detail, .tone-ink .poster-detail { font-size: var(--type-label); font-weight: 500; }
+.skill-inline { gap: 12px 24px; margin-top: 24px; }
+.skill-inline li { font-size: clamp(18px, 1.4vw, 28px); font-weight: 500; line-height: 1.5; }
+.case-aside dt { font-size: var(--type-label); font-weight: 500; }
+.media-note, .scene-caption { font-size: var(--type-label-small); font-weight: 500; }
+.form-controls button, .form-state { font-size: var(--type-label-small); font-weight: 500; }
+.statement-stats span { font-size: var(--type-label); font-weight: 500; max-width: 260px; }
+
+/* Clip the moving artwork inside the media, independently of hover feedback. */
+.poster-visual {
+  position: absolute; inset: 0; display: flex; flex-direction: column;
+  justify-content: center; padding: inherit; background: inherit;
+}
+.poster-visual > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.poster-copy { position: relative; z-index: 1; }
+.poster-top, .poster-registration { z-index: 2; }
+.project-title-row { overflow: visible; }
+.project-title-row h3 { font-size: clamp(32px, 3vw, 76px); font-weight: 550; line-height: 1.12; }
+.project-card { transform-origin: 50% 50%; }
+.project-card:focus-within { opacity: 1 !important; transform: none !important; }
+.project-card:focus-within .motion-char { opacity: 1 !important; transform: none !important; }
+.project-card:focus-within .project-meta, .project-card:focus-within .project-scope,
+[data-scroll-item]:focus-within { opacity: 1 !important; transform: none !important; }
+.motion-word-clip { display: inline-block; overflow: clip; vertical-align: top; padding-bottom: .13em; margin-bottom: -.13em; }
+.motion-word { display: inline-block; white-space: nowrap; }
+.motion-char { display: inline-block; transform-origin: 50% 100%; }
+
+.statement-section { position: relative; }
+.code-assembly {
+  grid-column: 1; grid-row: 2; align-self: center; justify-self: center;
+  width: 110%; max-width: 680px; pointer-events: none;
+}
+.code-assembly svg { width: 100%; height: auto; overflow: visible; }
+.statement-body { grid-row: 2; align-self: center; position: relative; z-index: 1; }
+.statement-stats { grid-row: 3; }
+.selected-section, .work-index { position: relative; isolation: isolate; overflow: clip; }
+.scroll-routes {
+  position: absolute; right: -14vw; top: -120px; width: min(74vw, 1200px);
+  height: 100%; min-height: 1500px; pointer-events: none; z-index: -1; opacity: .2;
+}
+.scroll-routes svg { height: 100%; width: 100%; overflow: visible; }
+.route-back { stroke: #b0bad2; stroke-width: 24px; }
+.route-front { stroke: #164dff; stroke-width: 26px; }
+.route-plane rect { fill: var(--paper); stroke-width: 12px; }
+.route-path { stroke-dasharray: 1; stroke-dashoffset: 0; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+#selected-work, #contact { scroll-margin-top: 130px; }
+
+@media (max-width: 1000px) {
+  .code-assembly { width: 110%; }
+  .hero-discipline { font-size: 12px; }
+}
+@media (max-width: 700px) {
+  :root { --type-label: 14px; --type-label-small: 12px; --type-project-label: 15px; }
+  .hero-discipline { font-size: 13px; }
+  .project-meta { gap: 8px 12px; margin-top: 18px; }
+  .project-meta .mono:last-child { max-width: 72%; }
+  .project-scope { font-size: 15px; line-height: 1.5; }
+  .project-title-row h3 { font-size: 30px; }
+  .poster-top { left: 22px; right: 22px; }
+  .poster-detail, .tone-ink .poster-detail { font-size: 14px; }
+  .scene-caption { max-width: 180px; font-size: 11px; bottom: 74px; left: 5%; }
+  .form-controls button { font-size: 12px; }
+  .skill-inline li { font-size: 18px; }
+  .statement-stats span { font-size: 13px; }
+  .code-assembly { grid-column: 1; grid-row: 2; width: 90%; max-width: 360px; }
+  .statement-body { grid-row: 3; }
+  .statement-stats { grid-row: 4; gap: 28px; }
+  .scroll-routes { width: 115vw; right: -45vw; opacity: .14; }
+  .footer-bottom { align-items: flex-start; }
+  .footer-bottom > div { flex-wrap: wrap; gap: 12px 24px; }
+  #selected-work, #contact { scroll-margin-top: 100px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .motion-char, .project-card, .poster-visual, .assembly-piece, .route-plane {
+    transform: none !important; opacity: 1 !important;
+  }
+  .route-path { stroke-dashoffset: 0 !important; }
+}

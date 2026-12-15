@@ -1,0 +1,122 @@
+{
+  "description": "Selected homepage views from the supplied Bionova Florida screenshot. Desktop captures provide storefront context, not before-and-after evidence of iOS fixes. Storefront imagery, product statements and promotions are captured content, not portfolio authorship or independent claims.",
+  "sources": [
+    {
+      "key": "homepage",
+      "file": "bionovaflorida.com_.png",
+      "sha256": "cbbd61beccfce04d37f893defc2dfed6df49541400dc24e9c00f682ea84f008a",
+      "width": 1600,
+      "height": 7183
+    }
+  ],
+  "assets": [
+    {
+      "asset": "hero",
+      "source": "homepage",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1600,
+        "height": 854
+      },
+      "variants": [
+        {
+          "src": "/projects/bionova-florida/hero-480.webp",
+          "width": 480,
+          "height": 256,
+          "bytes": 31810
+        },
+        {
+          "src": "/projects/bionova-florida/hero-768.webp",
+          "width": 768,
+          "height": 410,
+          "bytes": 66298
+        },
+        {
+          "src": "/projects/bionova-florida/hero-1280.webp",
+          "width": 1280,
+          "height": 683,
+          "bytes": 145852
+        },
+        {
+          "src": "/projects/bionova-florida/hero-1600.webp",
+          "width": 1600,
+          "height": 854,
+          "bytes": 211420
+        }
+      ]
+    },
+    {
+      "asset": "bestsellers",
+      "source": "homepage",
+      "crop": {
+        "left": 0,
+        "top": 992,
+        "width": 1600,
+        "height": 800
+      },
+      "variants": [
+        {
+          "src": "/projects/bionova-florida/bestsellers-480.webp",
+          "width": 480,
+          "height": 240,
+          "bytes": 10736
+        },
+        {
+          "src": "/projects/bionova-florida/bestsellers-768.webp",
+          "width": 768,
+          "height": 384,
+          "bytes": 20412
+        },
+        {
+          "src": "/projects/bionova-florida/bestsellers-1280.webp",
+          "width": 1280,
+          "height": 640,
+          "bytes": 43508
+        },
+        {
+          "src": "/projects/bionova-florida/bestsellers-1600.webp",
+          "width": 1600,
+          "height": 800,
+          "bytes": 57982
+        }
+      ]
+    },
+    {
+      "asset": "catalog",
+      "source": "homepage",
+      "crop": {
+        "left": 0,
+        "top": 1970,
+        "width": 1600,
+        "height": 1220
+      },
+      "variants": [
+        {
+          "src": "/projects/bionova-florida/catalog-480.webp",
+          "width": 480,
+          "height": 366,
+          "bytes": 19436
+        },
+        {
+          "src": "/projects/bionova-florida/catalog-768.webp",
+          "width": 768,
+          "height": 586,
+          "bytes": 36764
+        },
+        {
+          "src": "/projects/bionova-florida/catalog-1280.webp",
+          "width": 1280,
+          "height": 976,
+          "bytes": 75564
+        },
+        {
+          "src": "/projects/bionova-florida/catalog-1600.webp",
+          "width": 1600,
+          "height": 1220,
+          "bytes": 103312
+        }
+      ]
+    }
+  ]
+}

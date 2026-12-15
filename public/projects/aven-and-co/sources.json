@@ -1,0 +1,238 @@
+{
+  "description": "Three supplied Aven & Co. screenshots cropped to homepage, collection, editorial, product spotlight and empty shopping bag with its complete open style-assistant panel. Repeated footer content is omitted where practical; larger links open the selected crop. Authored imagery and colors are unchanged.",
+  "sources": [
+    {
+      "key": "homepage",
+      "file": "avencostandard.com___cd=b5a600cbf5fb73b22488fd301d5928723a44c524204da45c89400c1e20839d9b&_uid=145362944374&pb=0.png",
+      "sha256": "0a679a6c164df97643fef71d84bf4b9dd073111ab50589dbc816a06f1b235c63",
+      "width": 1975,
+      "height": 5868
+    },
+    {
+      "key": "collection",
+      "file": "avencostandard.com_collections_all.png",
+      "sha256": "b9c3630a51907cdbb5f918fdb81b55de7bfee519478ffb5a6954a32d4c86653c",
+      "width": 1975,
+      "height": 3772
+    },
+    {
+      "key": "cart",
+      "file": "avencostandard.com_cart.png",
+      "sha256": "92502804c4ee82b7d5ff9daf4a3ae8c73671f6f56b12b5c8fceb1279352ae0a6",
+      "width": 1975,
+      "height": 1605
+    }
+  ],
+  "assets": [
+    {
+      "asset": "cover",
+      "source": "homepage",
+      "crop": {
+        "left": 990,
+        "top": 175,
+        "width": 815,
+        "height": 680
+      },
+      "variants": [
+        {
+          "src": "/projects/aven-and-co/cover-480.webp",
+          "width": 480,
+          "height": 400,
+          "bytes": 15600
+        },
+        {
+          "src": "/projects/aven-and-co/cover-768.webp",
+          "width": 768,
+          "height": 641,
+          "bytes": 34308
+        },
+        {
+          "src": "/projects/aven-and-co/cover-815.webp",
+          "width": 815,
+          "height": 680,
+          "bytes": 36020
+        }
+      ]
+    },
+    {
+      "asset": "hero",
+      "source": "homepage",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1235
+      },
+      "variants": [
+        {
+          "src": "/projects/aven-and-co/hero-480.webp",
+          "width": 480,
+          "height": 300,
+          "bytes": 10302
+        },
+        {
+          "src": "/projects/aven-and-co/hero-768.webp",
+          "width": 768,
+          "height": 480,
+          "bytes": 20004
+        },
+        {
+          "src": "/projects/aven-and-co/hero-1280.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 42890
+        },
+        {
+          "src": "/projects/aven-and-co/hero-1920.webp",
+          "width": 1920,
+          "height": 1201,
+          "bytes": 82484
+        }
+      ]
+    },
+    {
+      "asset": "collection",
+      "source": "collection",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1080
+      },
+      "variants": [
+        {
+          "src": "/projects/aven-and-co/collection-480.webp",
+          "width": 480,
+          "height": 262,
+          "bytes": 11912
+        },
+        {
+          "src": "/projects/aven-and-co/collection-768.webp",
+          "width": 768,
+          "height": 420,
+          "bytes": 26162
+        },
+        {
+          "src": "/projects/aven-and-co/collection-1280.webp",
+          "width": 1280,
+          "height": 700,
+          "bytes": 57214
+        },
+        {
+          "src": "/projects/aven-and-co/collection-1920.webp",
+          "width": 1920,
+          "height": 1050,
+          "bytes": 104118
+        }
+      ]
+    },
+    {
+      "asset": "editorial",
+      "source": "homepage",
+      "crop": {
+        "left": 138,
+        "top": 2317,
+        "width": 1700,
+        "height": 1365
+      },
+      "variants": [
+        {
+          "src": "/projects/aven-and-co/editorial-480.webp",
+          "width": 480,
+          "height": 385,
+          "bytes": 24552
+        },
+        {
+          "src": "/projects/aven-and-co/editorial-768.webp",
+          "width": 768,
+          "height": 617,
+          "bytes": 48276
+        },
+        {
+          "src": "/projects/aven-and-co/editorial-1280.webp",
+          "width": 1280,
+          "height": 1028,
+          "bytes": 102414
+        },
+        {
+          "src": "/projects/aven-and-co/editorial-1700.webp",
+          "width": 1700,
+          "height": 1365,
+          "bytes": 171556
+        }
+      ]
+    },
+    {
+      "asset": "spotlight",
+      "source": "homepage",
+      "crop": {
+        "left": 50,
+        "top": 3763,
+        "width": 1875,
+        "height": 760
+      },
+      "variants": [
+        {
+          "src": "/projects/aven-and-co/spotlight-480.webp",
+          "width": 480,
+          "height": 195,
+          "bytes": 8720
+        },
+        {
+          "src": "/projects/aven-and-co/spotlight-768.webp",
+          "width": 768,
+          "height": 311,
+          "bytes": 17168
+        },
+        {
+          "src": "/projects/aven-and-co/spotlight-1280.webp",
+          "width": 1280,
+          "height": 519,
+          "bytes": 37014
+        },
+        {
+          "src": "/projects/aven-and-co/spotlight-1875.webp",
+          "width": 1875,
+          "height": 760,
+          "bytes": 65626
+        }
+      ]
+    },
+    {
+      "asset": "cart",
+      "source": "cart",
+      "crop": {
+        "left": 0,
+        "top": 160,
+        "width": 1975,
+        "height": 1048
+      },
+      "variants": [
+        {
+          "src": "/projects/aven-and-co/cart-480.webp",
+          "width": 480,
+          "height": 255,
+          "bytes": 7292
+        },
+        {
+          "src": "/projects/aven-and-co/cart-768.webp",
+          "width": 768,
+          "height": 408,
+          "bytes": 14596
+        },
+        {
+          "src": "/projects/aven-and-co/cart-1280.webp",
+          "width": 1280,
+          "height": 679,
+          "bytes": 30960
+        },
+        {
+          "src": "/projects/aven-and-co/cart-1920.webp",
+          "width": 1920,
+          "height": 1019,
+          "bytes": 55288
+        }
+      ]
+    }
+  ]
+}

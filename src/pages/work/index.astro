@@ -1,0 +1,11 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import ProjectCard from '../../components/ProjectCard.astro';
+import { projects } from '../../data/projects';
+import ScrollRoutes from '../../components/ScrollRoutes.astro';
+---
+<SiteLayout title="Selected work — Launce Dayao" description="Shopify storefronts, ecommerce improvements and full-stack applications. Explore Launce Dayao’s documented development contributions.">
+  <section class="page-heading wrap"><div class="section-top mono"><span>Project index</span><span>{projects.length} documented entries</span></div><h1>Projects</h1><p>Storefronts built from scratch, improvements to existing experiences, and applications that connect the pieces.</p></section>
+  <section class="wrap work-index" aria-labelledby="commerce-title"><ScrollRoutes /><div class="index-heading"><h2 id="commerce-title">Commerce</h2><span class="mono">Shopify & storefront experience</span></div><div class="project-grid">{projects.filter(p => p.category === 'Commerce').map(project => <ProjectCard project={project} />)}</div></section>
+  <section class="wrap work-index" aria-labelledby="application-title"><ScrollRoutes /><div class="index-heading"><h2 id="application-title">Applications</h2><span class="mono">Full-stack & AI integration</span></div><div class="project-grid">{projects.filter(p => p.category === 'Applications').map(project => <ProjectCard project={project} />)}</div></section>
+</SiteLayout>

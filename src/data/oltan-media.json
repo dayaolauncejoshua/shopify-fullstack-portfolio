@@ -1,0 +1,51 @@
+{
+  "cover": {
+    "src": "/projects/oltan/cover-1034.webp",
+    "fullSrc": "/projects/oltan/cover-1034.webp",
+    "srcSet": "/projects/oltan/cover-480.webp 480w, /projects/oltan/cover-768.webp 768w, /projects/oltan/cover-1034.webp 1034w",
+    "width": 1034,
+    "height": 580
+  },
+  "hero": {
+    "src": "/projects/oltan/hero-1280.webp",
+    "fullSrc": "/projects/oltan/hero-1920.webp",
+    "srcSet": "/projects/oltan/hero-480.webp 480w, /projects/oltan/hero-768.webp 768w, /projects/oltan/hero-1280.webp 1280w, /projects/oltan/hero-1920.webp 1920w",
+    "width": 1920,
+    "height": 982
+  },
+  "collection": {
+    "src": "/projects/oltan/collection-1280.webp",
+    "fullSrc": "/projects/oltan/collection-1920.webp",
+    "srcSet": "/projects/oltan/collection-480.webp 480w, /projects/oltan/collection-768.webp 768w, /projects/oltan/collection-1280.webp 1280w, /projects/oltan/collection-1920.webp 1920w",
+    "width": 1920,
+    "height": 1001
+  },
+  "product": {
+    "src": "/projects/oltan/product-1280.webp",
+    "fullSrc": "/projects/oltan/product-1680.webp",
+    "srcSet": "/projects/oltan/product-480.webp 480w, /projects/oltan/product-768.webp 768w, /projects/oltan/product-1280.webp 1280w, /projects/oltan/product-1680.webp 1680w",
+    "width": 1680,
+    "height": 850
+  },
+  "cart": {
+    "src": "/projects/oltan/cart-1280.webp",
+    "fullSrc": "/projects/oltan/cart-1680.webp",
+    "srcSet": "/projects/oltan/cart-480.webp 480w, /projects/oltan/cart-768.webp 768w, /projects/oltan/cart-1280.webp 1280w, /projects/oltan/cart-1680.webp 1680w",
+    "width": 1680,
+    "height": 545
+  },
+  "about": {
+    "src": "/projects/oltan/about-1280.webp",
+    "fullSrc": "/projects/oltan/about-1680.webp",
+    "srcSet": "/projects/oltan/about-480.webp 480w, /projects/oltan/about-768.webp 768w, /projects/oltan/about-1280.webp 1280w, /projects/oltan/about-1680.webp 1680w",
+    "width": 1680,
+    "height": 500
+  },
+  "contact": {
+    "src": "/projects/oltan/contact-1280.webp",
+    "fullSrc": "/projects/oltan/contact-1827.webp",
+    "srcSet": "/projects/oltan/contact-480.webp 480w, /projects/oltan/contact-768.webp 768w, /projects/oltan/contact-1280.webp 1280w, /projects/oltan/contact-1827.webp 1827w",
+    "width": 1827,
+    "height": 970
+  }
+}

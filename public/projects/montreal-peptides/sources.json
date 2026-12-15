@@ -1,0 +1,301 @@
+{
+  "description": "Six supplied Montreal Peptides screenshots cropped to the homepage opening, calculator, contact page, product selection, captured cart drawer and first complete collection row. Repeated navigation and footers are trimmed where practical. Original colors, text and image content are unchanged. Storefront product, laboratory and review statements remain captured content; they are not portfolio claims or independently verified results. The calculator is a screenshot, not an interactive portfolio tool.",
+  "sources": [
+    {
+      "key": "homepage",
+      "file": "montrealpeptides.com_.png",
+      "sha256": "6957f66c2d8a6e05e050754d7a920692a2310759287b72cc005d555932448786",
+      "width": 1600,
+      "height": 7618
+    },
+    {
+      "key": "collection",
+      "file": "montrealpeptides.com_collections_all-products.png",
+      "sha256": "0ddf5c162ec28d7c7a379eddb815322cce58dbf40f2e60ba2981d03a285f2a9c",
+      "width": 1600,
+      "height": 4099
+    },
+    {
+      "key": "product",
+      "file": "montrealpeptides.com_products_ghk-cu-100mg.png",
+      "sha256": "908d5764306dc713aa34310bb67b1cc36474cd48743bc6f78ab5bafee3fa20fa",
+      "width": 1600,
+      "height": 5986
+    },
+    {
+      "key": "cart",
+      "file": "montrealpeptides.com_products_ghk-cu-100mg (1).png",
+      "sha256": "d27cb194bdb0b363eea4f57a33320163f51c45e12c1cfaf1b94eea6abed9f178",
+      "width": 1600,
+      "height": 5986
+    },
+    {
+      "key": "calculator",
+      "file": "montrealpeptides.com_pages_peptides-calculator.png",
+      "sha256": "d3156b49e3c856dc6a1ad1e5981870738a5f1f4b38d3d32f566813b3e9dc56a4",
+      "width": 1600,
+      "height": 2384
+    },
+    {
+      "key": "contact",
+      "file": "montrealpeptides.com_pages_contact.png",
+      "sha256": "c56ef46c270b9d51535bc71fb58d449df8422c86232d782619568810e5ef92e4",
+      "width": 1600,
+      "height": 2511
+    }
+  ],
+  "assets": [
+    {
+      "asset": "cover",
+      "source": "homepage",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1600,
+        "height": 941
+      },
+      "variants": [
+        {
+          "src": "/projects/montreal-peptides/cover-480.webp",
+          "width": 480,
+          "height": 282,
+          "bytes": 14006
+        },
+        {
+          "src": "/projects/montreal-peptides/cover-768.webp",
+          "width": 768,
+          "height": 452,
+          "bytes": 25258
+        },
+        {
+          "src": "/projects/montreal-peptides/cover-1280.webp",
+          "width": 1280,
+          "height": 753,
+          "bytes": 47090
+        },
+        {
+          "src": "/projects/montreal-peptides/cover-1600.webp",
+          "width": 1600,
+          "height": 941,
+          "bytes": 61372
+        }
+      ]
+    },
+    {
+      "asset": "hero",
+      "source": "homepage",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1600,
+        "height": 941
+      },
+      "variants": [
+        {
+          "src": "/projects/montreal-peptides/hero-480.webp",
+          "width": 480,
+          "height": 282,
+          "bytes": 14006
+        },
+        {
+          "src": "/projects/montreal-peptides/hero-768.webp",
+          "width": 768,
+          "height": 452,
+          "bytes": 25258
+        },
+        {
+          "src": "/projects/montreal-peptides/hero-1280.webp",
+          "width": 1280,
+          "height": 753,
+          "bytes": 47090
+        },
+        {
+          "src": "/projects/montreal-peptides/hero-1600.webp",
+          "width": 1600,
+          "height": 941,
+          "bytes": 61372
+        }
+      ]
+    },
+    {
+      "asset": "calculator",
+      "source": "calculator",
+      "crop": {
+        "left": 0,
+        "top": 230,
+        "width": 1600,
+        "height": 1092
+      },
+      "variants": [
+        {
+          "src": "/projects/montreal-peptides/calculator-480.webp",
+          "width": 480,
+          "height": 328,
+          "bytes": 8892
+        },
+        {
+          "src": "/projects/montreal-peptides/calculator-768.webp",
+          "width": 768,
+          "height": 524,
+          "bytes": 17470
+        },
+        {
+          "src": "/projects/montreal-peptides/calculator-1280.webp",
+          "width": 1280,
+          "height": 874,
+          "bytes": 34976
+        },
+        {
+          "src": "/projects/montreal-peptides/calculator-1600.webp",
+          "width": 1600,
+          "height": 1092,
+          "bytes": 48176
+        }
+      ]
+    },
+    {
+      "asset": "contact",
+      "source": "contact",
+      "crop": {
+        "left": 0,
+        "top": 230,
+        "width": 1600,
+        "height": 1219
+      },
+      "variants": [
+        {
+          "src": "/projects/montreal-peptides/contact-480.webp",
+          "width": 480,
+          "height": 366,
+          "bytes": 7144
+        },
+        {
+          "src": "/projects/montreal-peptides/contact-768.webp",
+          "width": 768,
+          "height": 585,
+          "bytes": 15496
+        },
+        {
+          "src": "/projects/montreal-peptides/contact-1280.webp",
+          "width": 1280,
+          "height": 975,
+          "bytes": 31632
+        },
+        {
+          "src": "/projects/montreal-peptides/contact-1600.webp",
+          "width": 1600,
+          "height": 1219,
+          "bytes": 42284
+        }
+      ]
+    },
+    {
+      "asset": "product",
+      "source": "product",
+      "crop": {
+        "left": 0,
+        "top": 230,
+        "width": 1600,
+        "height": 1502
+      },
+      "variants": [
+        {
+          "src": "/projects/montreal-peptides/product-480.webp",
+          "width": 480,
+          "height": 451,
+          "bytes": 17938
+        },
+        {
+          "src": "/projects/montreal-peptides/product-768.webp",
+          "width": 768,
+          "height": 721,
+          "bytes": 36888
+        },
+        {
+          "src": "/projects/montreal-peptides/product-1280.webp",
+          "width": 1280,
+          "height": 1202,
+          "bytes": 76396
+        },
+        {
+          "src": "/projects/montreal-peptides/product-1600.webp",
+          "width": 1600,
+          "height": 1502,
+          "bytes": 104200
+        }
+      ]
+    },
+    {
+      "asset": "cart",
+      "source": "cart",
+      "crop": {
+        "left": 0,
+        "top": 376,
+        "width": 1600,
+        "height": 1356
+      },
+      "variants": [
+        {
+          "src": "/projects/montreal-peptides/cart-480.webp",
+          "width": 480,
+          "height": 407,
+          "bytes": 21254
+        },
+        {
+          "src": "/projects/montreal-peptides/cart-768.webp",
+          "width": 768,
+          "height": 651,
+          "bytes": 43604
+        },
+        {
+          "src": "/projects/montreal-peptides/cart-1280.webp",
+          "width": 1280,
+          "height": 1085,
+          "bytes": 91368
+        },
+        {
+          "src": "/projects/montreal-peptides/cart-1600.webp",
+          "width": 1600,
+          "height": 1356,
+          "bytes": 120766
+        }
+      ]
+    },
+    {
+      "asset": "collection",
+      "source": "collection",
+      "crop": {
+        "left": 0,
+        "top": 230,
+        "width": 1600,
+        "height": 680
+      },
+      "variants": [
+        {
+          "src": "/projects/montreal-peptides/collection-480.webp",
+          "width": 480,
+          "height": 204,
+          "bytes": 12142
+        },
+        {
+          "src": "/projects/montreal-peptides/collection-768.webp",
+          "width": 768,
+          "height": 326,
+          "bytes": 23406
+        },
+        {
+          "src": "/projects/montreal-peptides/collection-1280.webp",
+          "width": 1280,
+          "height": 544,
+          "bytes": 48172
+        },
+        {
+          "src": "/projects/montreal-peptides/collection-1600.webp",
+          "width": 1600,
+          "height": 680,
+          "bytes": 65220
+        }
+      ]
+    }
+  ]
+}

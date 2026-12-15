@@ -1,0 +1,51 @@
+{
+  "cover": {
+    "src": "/projects/senior-care-essentials/cover-1280.webp",
+    "fullSrc": "/projects/senior-care-essentials/cover-1535.webp",
+    "srcSet": "/projects/senior-care-essentials/cover-480.webp 480w, /projects/senior-care-essentials/cover-768.webp 768w, /projects/senior-care-essentials/cover-1280.webp 1280w, /projects/senior-care-essentials/cover-1535.webp 1535w",
+    "width": 1535,
+    "height": 1280
+  },
+  "hero": {
+    "src": "/projects/senior-care-essentials/hero-1280.webp",
+    "fullSrc": "/projects/senior-care-essentials/hero-1920.webp",
+    "srcSet": "/projects/senior-care-essentials/hero-480.webp 480w, /projects/senior-care-essentials/hero-768.webp 768w, /projects/senior-care-essentials/hero-1280.webp 1280w, /projects/senior-care-essentials/hero-1920.webp 1920w",
+    "width": 1920,
+    "height": 1186
+  },
+  "product": {
+    "src": "/projects/senior-care-essentials/product-1280.webp",
+    "fullSrc": "/projects/senior-care-essentials/product-1920.webp",
+    "srcSet": "/projects/senior-care-essentials/product-480.webp 480w, /projects/senior-care-essentials/product-768.webp 768w, /projects/senior-care-essentials/product-1280.webp 1280w, /projects/senior-care-essentials/product-1920.webp 1920w",
+    "width": 1920,
+    "height": 1184
+  },
+  "contact": {
+    "src": "/projects/senior-care-essentials/contact-1280.webp",
+    "fullSrc": "/projects/senior-care-essentials/contact-1920.webp",
+    "srcSet": "/projects/senior-care-essentials/contact-480.webp 480w, /projects/senior-care-essentials/contact-768.webp 768w, /projects/senior-care-essentials/contact-1280.webp 1280w, /projects/senior-care-essentials/contact-1920.webp 1920w",
+    "width": 1920,
+    "height": 1184
+  },
+  "subscriptions-admin": {
+    "src": "/projects/senior-care-essentials/subscriptions-admin-1280.webp",
+    "fullSrc": "/projects/senior-care-essentials/subscriptions-admin-1361.webp",
+    "srcSet": "/projects/senior-care-essentials/subscriptions-admin-480.webp 480w, /projects/senior-care-essentials/subscriptions-admin-768.webp 768w, /projects/senior-care-essentials/subscriptions-admin-1280.webp 1280w, /projects/senior-care-essentials/subscriptions-admin-1361.webp 1361w",
+    "width": 1361,
+    "height": 901
+  },
+  "checkout-annual": {
+    "src": "/projects/senior-care-essentials/checkout-annual-1280.webp",
+    "fullSrc": "/projects/senior-care-essentials/checkout-annual-1397.webp",
+    "srcSet": "/projects/senior-care-essentials/checkout-annual-480.webp 480w, /projects/senior-care-essentials/checkout-annual-768.webp 768w, /projects/senior-care-essentials/checkout-annual-1280.webp 1280w, /projects/senior-care-essentials/checkout-annual-1397.webp 1397w",
+    "width": 1397,
+    "height": 1300
+  },
+  "checkout-monthly": {
+    "src": "/projects/senior-care-essentials/checkout-monthly-1280.webp",
+    "fullSrc": "/projects/senior-care-essentials/checkout-monthly-1895.webp",
+    "srcSet": "/projects/senior-care-essentials/checkout-monthly-480.webp 480w, /projects/senior-care-essentials/checkout-monthly-768.webp 768w, /projects/senior-care-essentials/checkout-monthly-1280.webp 1280w, /projects/senior-care-essentials/checkout-monthly-1895.webp 1895w",
+    "width": 1895,
+    "height": 1302
+  }
+}

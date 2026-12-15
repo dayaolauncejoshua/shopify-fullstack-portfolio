@@ -1,0 +1,203 @@
+{
+  "description": "Four supplied Lexar Ontario screenshots presented in the Lexar Peptides portfolio case: homepage opening, product options, captured cart drawer and first complete collection row. Repeated footers, long reviews and secondary sections are excluded from delivery crops. Native storefront content and colors are unchanged. Product, laboratory, review and promotional statements are captured storefront content, not independent portfolio claims.",
+  "sources": [
+    {
+      "key": "homepage",
+      "file": "lexarontario.com_.png",
+      "sha256": "a7575b82d4713a10163aabb2d1e18d3c8af24026716dccc342251c87152af8cb",
+      "width": 1600,
+      "height": 7046
+    },
+    {
+      "key": "collection",
+      "file": "lexarontario.com_collections_all-products.png",
+      "sha256": "f849e7d82353da6f13dd2523f23eaeea449fa4b408c1dc5e55078d8c3c544fb5",
+      "width": 1600,
+      "height": 4290
+    },
+    {
+      "key": "product",
+      "file": "lexarontario.com_products_benzyl-alcohol-0-9.png",
+      "sha256": "b9d5aefbd8819e95e3b8cffe117e02e19aad9d918d4690737cedbe8c4ed5cc0c",
+      "width": 1600,
+      "height": 8962
+    },
+    {
+      "key": "cart",
+      "file": "lexarontario.com_products_aod-9604.png",
+      "sha256": "d8affdbfc84bce2da92e205ebe1ba7cd5eb86a02deed9a7b2312ede1013f4d8a",
+      "width": 1600,
+      "height": 13327
+    }
+  ],
+  "assets": [
+    {
+      "asset": "cover",
+      "source": "homepage",
+      "crop": {
+        "left": 840,
+        "top": 178,
+        "width": 550,
+        "height": 390
+      },
+      "variants": [
+        {
+          "src": "/projects/lexar-peptides/cover-480.webp",
+          "width": 480,
+          "height": 340,
+          "bytes": 7724
+        },
+        {
+          "src": "/projects/lexar-peptides/cover-550.webp",
+          "width": 550,
+          "height": 390,
+          "bytes": 9496
+        }
+      ]
+    },
+    {
+      "asset": "hero",
+      "source": "homepage",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1600,
+        "height": 890
+      },
+      "variants": [
+        {
+          "src": "/projects/lexar-peptides/hero-480.webp",
+          "width": 480,
+          "height": 267,
+          "bytes": 14072
+        },
+        {
+          "src": "/projects/lexar-peptides/hero-768.webp",
+          "width": 768,
+          "height": 427,
+          "bytes": 27854
+        },
+        {
+          "src": "/projects/lexar-peptides/hero-1280.webp",
+          "width": 1280,
+          "height": 712,
+          "bytes": 50448
+        },
+        {
+          "src": "/projects/lexar-peptides/hero-1600.webp",
+          "width": 1600,
+          "height": 890,
+          "bytes": 63448
+        }
+      ]
+    },
+    {
+      "asset": "product",
+      "source": "product",
+      "crop": {
+        "left": 0,
+        "top": 155,
+        "width": 1600,
+        "height": 1500
+      },
+      "variants": [
+        {
+          "src": "/projects/lexar-peptides/product-480.webp",
+          "width": 480,
+          "height": 450,
+          "bytes": 17798
+        },
+        {
+          "src": "/projects/lexar-peptides/product-768.webp",
+          "width": 768,
+          "height": 720,
+          "bytes": 36010
+        },
+        {
+          "src": "/projects/lexar-peptides/product-1280.webp",
+          "width": 1280,
+          "height": 1200,
+          "bytes": 73606
+        },
+        {
+          "src": "/projects/lexar-peptides/product-1600.webp",
+          "width": 1600,
+          "height": 1500,
+          "bytes": 98406
+        }
+      ]
+    },
+    {
+      "asset": "cart",
+      "source": "cart",
+      "crop": {
+        "left": 0,
+        "top": 500,
+        "width": 1600,
+        "height": 1220
+      },
+      "variants": [
+        {
+          "src": "/projects/lexar-peptides/cart-480.webp",
+          "width": 480,
+          "height": 366,
+          "bytes": 14882
+        },
+        {
+          "src": "/projects/lexar-peptides/cart-768.webp",
+          "width": 768,
+          "height": 586,
+          "bytes": 31902
+        },
+        {
+          "src": "/projects/lexar-peptides/cart-1280.webp",
+          "width": 1280,
+          "height": 976,
+          "bytes": 63418
+        },
+        {
+          "src": "/projects/lexar-peptides/cart-1600.webp",
+          "width": 1600,
+          "height": 1220,
+          "bytes": 84866
+        }
+      ]
+    },
+    {
+      "asset": "collection",
+      "source": "collection",
+      "crop": {
+        "left": 0,
+        "top": 245,
+        "width": 1600,
+        "height": 1060
+      },
+      "variants": [
+        {
+          "src": "/projects/lexar-peptides/collection-480.webp",
+          "width": 480,
+          "height": 318,
+          "bytes": 13250
+        },
+        {
+          "src": "/projects/lexar-peptides/collection-768.webp",
+          "width": 768,
+          "height": 509,
+          "bytes": 26110
+        },
+        {
+          "src": "/projects/lexar-peptides/collection-1280.webp",
+          "width": 1280,
+          "height": 848,
+          "bytes": 52476
+        },
+        {
+          "src": "/projects/lexar-peptides/collection-1600.webp",
+          "width": 1600,
+          "height": 1060,
+          "bytes": 71346
+        }
+      ]
+    }
+  ]
+}

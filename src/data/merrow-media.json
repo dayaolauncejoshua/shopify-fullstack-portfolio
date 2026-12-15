@@ -1,0 +1,37 @@
+{
+  "cover": {
+    "src": "/projects/merrow-supply/cover-875.webp",
+    "fullSrc": "/projects/merrow-supply/cover-875.webp",
+    "srcSet": "/projects/merrow-supply/cover-480.webp 480w, /projects/merrow-supply/cover-768.webp 768w, /projects/merrow-supply/cover-875.webp 875w",
+    "width": 875,
+    "height": 672
+  },
+  "hero": {
+    "src": "/projects/merrow-supply/hero-1280.webp",
+    "fullSrc": "/projects/merrow-supply/hero-1920.webp",
+    "srcSet": "/projects/merrow-supply/hero-480.webp 480w, /projects/merrow-supply/hero-768.webp 768w, /projects/merrow-supply/hero-1280.webp 1280w, /projects/merrow-supply/hero-1920.webp 1920w",
+    "width": 1920,
+    "height": 953
+  },
+  "collection": {
+    "src": "/projects/merrow-supply/collection-1280.webp",
+    "fullSrc": "/projects/merrow-supply/collection-1920.webp",
+    "srcSet": "/projects/merrow-supply/collection-480.webp 480w, /projects/merrow-supply/collection-768.webp 768w, /projects/merrow-supply/collection-1280.webp 1280w, /projects/merrow-supply/collection-1920.webp 1920w",
+    "width": 1920,
+    "height": 943
+  },
+  "about": {
+    "src": "/projects/merrow-supply/about-1280.webp",
+    "fullSrc": "/projects/merrow-supply/about-1920.webp",
+    "srcSet": "/projects/merrow-supply/about-480.webp 480w, /projects/merrow-supply/about-768.webp 768w, /projects/merrow-supply/about-1280.webp 1280w, /projects/merrow-supply/about-1920.webp 1920w",
+    "width": 1920,
+    "height": 1371
+  },
+  "contact": {
+    "src": "/projects/merrow-supply/contact-1280.webp",
+    "fullSrc": "/projects/merrow-supply/contact-1920.webp",
+    "srcSet": "/projects/merrow-supply/contact-480.webp 480w, /projects/merrow-supply/contact-768.webp 768w, /projects/merrow-supply/contact-1280.webp 1280w, /projects/merrow-supply/contact-1920.webp 1920w",
+    "width": 1920,
+    "height": 1099
+  }
+}

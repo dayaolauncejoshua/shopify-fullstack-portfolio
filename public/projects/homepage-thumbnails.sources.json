@@ -1,0 +1,540 @@
+{
+  "description": "Consistent 16:10 full-width homepage viewports for edge-to-edge project-card previews. No reconstructed pixels or source upscaling.",
+  "assets": [
+    {
+      "slug": "romy",
+      "source": "ROMY Homepage.png",
+      "sha256": "8f2e763b9489ad498b47b3e89cb09b538fc1a6210d101a3e09334ea054fe34ce",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1957,
+        "height": 1223
+      },
+      "variants": [
+        {
+          "src": "/projects/romy/homepage-thumbnail-480.webp",
+          "width": 480,
+          "height": 300,
+          "bytes": 21578
+        },
+        {
+          "src": "/projects/romy/homepage-thumbnail-768.webp",
+          "width": 768,
+          "height": 480,
+          "bytes": 42700
+        },
+        {
+          "src": "/projects/romy/homepage-thumbnail-1280.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 88396
+        },
+        {
+          "src": "/projects/romy/homepage-thumbnail-1920.webp",
+          "width": 1920,
+          "height": 1200,
+          "bytes": 156328
+        },
+        {
+          "src": "/projects/romy/homepage-thumbnail-1957.webp",
+          "width": 1957,
+          "height": 1223,
+          "bytes": 159074
+        }
+      ]
+    },
+    {
+      "slug": "senior-care-essentials",
+      "source": "seniorcareessentials.com.au_.png",
+      "sha256": "70acf8bf9ddf0de6bfeb3cc10890e02dd5f178963a9a452d985f23e1843519c0",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1234
+      },
+      "variants": [
+        {
+          "src": "/projects/senior-care-essentials/homepage-thumbnail-480.webp",
+          "width": 480,
+          "height": 300,
+          "bytes": 19708
+        },
+        {
+          "src": "/projects/senior-care-essentials/homepage-thumbnail-768.webp",
+          "width": 768,
+          "height": 480,
+          "bytes": 39978
+        },
+        {
+          "src": "/projects/senior-care-essentials/homepage-thumbnail-1280.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 80190
+        },
+        {
+          "src": "/projects/senior-care-essentials/homepage-thumbnail-1920.webp",
+          "width": 1920,
+          "height": 1200,
+          "bytes": 133356
+        },
+        {
+          "src": "/projects/senior-care-essentials/homepage-thumbnail-1975.webp",
+          "width": 1975,
+          "height": 1234,
+          "bytes": 135708
+        }
+      ]
+    },
+    {
+      "slug": "solenne-living",
+      "source": "solennelivingapparel.com_.png",
+      "sha256": "ff0c68a06a73acc1c56d62118ce208e7fe646cea694212b6ded29cda581ad638",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1234
+      },
+      "variants": [
+        {
+          "src": "/projects/solenne-living/homepage-thumbnail-480.webp",
+          "width": 480,
+          "height": 300,
+          "bytes": 24358
+        },
+        {
+          "src": "/projects/solenne-living/homepage-thumbnail-768.webp",
+          "width": 768,
+          "height": 480,
+          "bytes": 54418
+        },
+        {
+          "src": "/projects/solenne-living/homepage-thumbnail-1280.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 124928
+        },
+        {
+          "src": "/projects/solenne-living/homepage-thumbnail-1920.webp",
+          "width": 1920,
+          "height": 1200,
+          "bytes": 244486
+        },
+        {
+          "src": "/projects/solenne-living/homepage-thumbnail-1975.webp",
+          "width": 1975,
+          "height": 1234,
+          "bytes": 257164
+        }
+      ]
+    },
+    {
+      "slug": "veldan",
+      "source": "shopveldan.com_ RED.png",
+      "sha256": "b36d1b7d957ae809b843c2305c4f2fd1ceceaf48fc8af68247491e64e5f57831",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1234
+      },
+      "variants": [
+        {
+          "src": "/projects/veldan/homepage-thumbnail-480.webp",
+          "width": 480,
+          "height": 300,
+          "bytes": 16610
+        },
+        {
+          "src": "/projects/veldan/homepage-thumbnail-768.webp",
+          "width": 768,
+          "height": 480,
+          "bytes": 30150
+        },
+        {
+          "src": "/projects/veldan/homepage-thumbnail-1280.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 62400
+        },
+        {
+          "src": "/projects/veldan/homepage-thumbnail-1920.webp",
+          "width": 1920,
+          "height": 1200,
+          "bytes": 126962
+        },
+        {
+          "src": "/projects/veldan/homepage-thumbnail-1975.webp",
+          "width": 1975,
+          "height": 1234,
+          "bytes": 134752
+        }
+      ]
+    },
+    {
+      "slug": "oltan",
+      "source": "shopoltan.com_.png",
+      "sha256": "37609ed13613a45c5fca18b6e152d93e5d9073b753e9ad7652b9721739390db1",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1234
+      },
+      "variants": [
+        {
+          "src": "/projects/oltan/homepage-thumbnail-480.webp",
+          "width": 480,
+          "height": 300,
+          "bytes": 19486
+        },
+        {
+          "src": "/projects/oltan/homepage-thumbnail-768.webp",
+          "width": 768,
+          "height": 480,
+          "bytes": 40830
+        },
+        {
+          "src": "/projects/oltan/homepage-thumbnail-1280.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 93258
+        },
+        {
+          "src": "/projects/oltan/homepage-thumbnail-1920.webp",
+          "width": 1920,
+          "height": 1200,
+          "bytes": 182906
+        },
+        {
+          "src": "/projects/oltan/homepage-thumbnail-1975.webp",
+          "width": 1975,
+          "height": 1234,
+          "bytes": 193110
+        }
+      ]
+    },
+    {
+      "slug": "kervo-collective",
+      "source": "kervocollective.com_.png",
+      "sha256": "fefa471223005e32716dbbccb3323c9d035f0547fceb84ad73c606e79e6d25da",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1234
+      },
+      "variants": [
+        {
+          "src": "/projects/kervo-collective/homepage-thumbnail-480.webp",
+          "width": 480,
+          "height": 300,
+          "bytes": 20846
+        },
+        {
+          "src": "/projects/kervo-collective/homepage-thumbnail-768.webp",
+          "width": 768,
+          "height": 480,
+          "bytes": 36826
+        },
+        {
+          "src": "/projects/kervo-collective/homepage-thumbnail-1280.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 71842
+        },
+        {
+          "src": "/projects/kervo-collective/homepage-thumbnail-1920.webp",
+          "width": 1920,
+          "height": 1200,
+          "bytes": 119282
+        },
+        {
+          "src": "/projects/kervo-collective/homepage-thumbnail-1975.webp",
+          "width": 1975,
+          "height": 1234,
+          "bytes": 119398
+        }
+      ]
+    },
+    {
+      "slug": "merrow-supply",
+      "source": "merrowsupply.com_.png",
+      "sha256": "fa48fcfc246bcdc3f7b1b4212d2c47b6d869bb2df6cf930d711bf4c0c2512db0",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1234
+      },
+      "variants": [
+        {
+          "src": "/projects/merrow-supply/homepage-thumbnail-480.webp",
+          "width": 480,
+          "height": 300,
+          "bytes": 20098
+        },
+        {
+          "src": "/projects/merrow-supply/homepage-thumbnail-768.webp",
+          "width": 768,
+          "height": 480,
+          "bytes": 40842
+        },
+        {
+          "src": "/projects/merrow-supply/homepage-thumbnail-1280.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 92846
+        },
+        {
+          "src": "/projects/merrow-supply/homepage-thumbnail-1920.webp",
+          "width": 1920,
+          "height": 1200,
+          "bytes": 189572
+        },
+        {
+          "src": "/projects/merrow-supply/homepage-thumbnail-1975.webp",
+          "width": 1975,
+          "height": 1234,
+          "bytes": 201980
+        }
+      ]
+    },
+    {
+      "slug": "maison-vera",
+      "source": "shopmaisonvera.com_.png",
+      "sha256": "a5c23c9f525001f43f114391c4ad937064500fa5579e41b38ef9e65f8940336b",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1234
+      },
+      "variants": [
+        {
+          "src": "/projects/maison-vera/homepage-thumbnail-480.webp",
+          "width": 480,
+          "height": 300,
+          "bytes": 27316
+        },
+        {
+          "src": "/projects/maison-vera/homepage-thumbnail-768.webp",
+          "width": 768,
+          "height": 480,
+          "bytes": 61000
+        },
+        {
+          "src": "/projects/maison-vera/homepage-thumbnail-1280.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 137268
+        },
+        {
+          "src": "/projects/maison-vera/homepage-thumbnail-1920.webp",
+          "width": 1920,
+          "height": 1200,
+          "bytes": 242150
+        },
+        {
+          "src": "/projects/maison-vera/homepage-thumbnail-1975.webp",
+          "width": 1975,
+          "height": 1234,
+          "bytes": 244872
+        }
+      ]
+    },
+    {
+      "slug": "aven-and-co",
+      "source": "avencostandard.com___cd=b5a600cbf5fb73b22488fd301d5928723a44c524204da45c89400c1e20839d9b&_uid=145362944374&pb=0.png",
+      "sha256": "0a679a6c164df97643fef71d84bf4b9dd073111ab50589dbc816a06f1b235c63",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1234
+      },
+      "variants": [
+        {
+          "src": "/projects/aven-and-co/homepage-thumbnail-480.webp",
+          "width": 480,
+          "height": 300,
+          "bytes": 14612
+        },
+        {
+          "src": "/projects/aven-and-co/homepage-thumbnail-768.webp",
+          "width": 768,
+          "height": 480,
+          "bytes": 29260
+        },
+        {
+          "src": "/projects/aven-and-co/homepage-thumbnail-1280.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 66956
+        },
+        {
+          "src": "/projects/aven-and-co/homepage-thumbnail-1920.webp",
+          "width": 1920,
+          "height": 1200,
+          "bytes": 126956
+        },
+        {
+          "src": "/projects/aven-and-co/homepage-thumbnail-1975.webp",
+          "width": 1975,
+          "height": 1234,
+          "bytes": 128648
+        }
+      ]
+    },
+    {
+      "slug": "issue-no",
+      "source": "theissueno.com_ (1).png",
+      "sha256": "e113286b90056f3322efc82f9f54f8131a56e7825e4ab05f704d244c3e4e4e95",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1600,
+        "height": 1000
+      },
+      "variants": [
+        {
+          "src": "/projects/issue-no/homepage-thumbnail-480.webp",
+          "width": 480,
+          "height": 300,
+          "bytes": 35398
+        },
+        {
+          "src": "/projects/issue-no/homepage-thumbnail-768.webp",
+          "width": 768,
+          "height": 480,
+          "bytes": 79376
+        },
+        {
+          "src": "/projects/issue-no/homepage-thumbnail-1280.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 179156
+        },
+        {
+          "src": "/projects/issue-no/homepage-thumbnail-1600.webp",
+          "width": 1600,
+          "height": 1000,
+          "bytes": 227690
+        }
+      ]
+    },
+    {
+      "slug": "montreal-peptides",
+      "source": "montrealpeptides.com_.png",
+      "sha256": "6957f66c2d8a6e05e050754d7a920692a2310759287b72cc005d555932448786",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1600,
+        "height": 1000
+      },
+      "variants": [
+        {
+          "src": "/projects/montreal-peptides/homepage-thumbnail-480.webp",
+          "width": 480,
+          "height": 300,
+          "bytes": 19888
+        },
+        {
+          "src": "/projects/montreal-peptides/homepage-thumbnail-768.webp",
+          "width": 768,
+          "height": 480,
+          "bytes": 35744
+        },
+        {
+          "src": "/projects/montreal-peptides/homepage-thumbnail-1280.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 65374
+        },
+        {
+          "src": "/projects/montreal-peptides/homepage-thumbnail-1600.webp",
+          "width": 1600,
+          "height": 1000,
+          "bytes": 86886
+        }
+      ]
+    },
+    {
+      "slug": "lexar-peptides",
+      "source": "lexarontario.com_.png",
+      "sha256": "a7575b82d4713a10163aabb2d1e18d3c8af24026716dccc342251c87152af8cb",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1600,
+        "height": 1000
+      },
+      "variants": [
+        {
+          "src": "/projects/lexar-peptides/homepage-thumbnail-480.webp",
+          "width": 480,
+          "height": 300,
+          "bytes": 25418
+        },
+        {
+          "src": "/projects/lexar-peptides/homepage-thumbnail-768.webp",
+          "width": 768,
+          "height": 480,
+          "bytes": 48726
+        },
+        {
+          "src": "/projects/lexar-peptides/homepage-thumbnail-1280.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 83730
+        },
+        {
+          "src": "/projects/lexar-peptides/homepage-thumbnail-1600.webp",
+          "width": 1600,
+          "height": 1000,
+          "bytes": 104302
+        }
+      ]
+    },
+    {
+      "slug": "bionova-florida",
+      "source": "bionovaflorida.com_.png",
+      "sha256": "cbbd61beccfce04d37f893defc2dfed6df49541400dc24e9c00f682ea84f008a",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1600,
+        "height": 1000
+      },
+      "variants": [
+        {
+          "src": "/projects/bionova-florida/homepage-thumbnail-480.webp",
+          "width": 480,
+          "height": 300,
+          "bytes": 34844
+        },
+        {
+          "src": "/projects/bionova-florida/homepage-thumbnail-768.webp",
+          "width": 768,
+          "height": 480,
+          "bytes": 71504
+        },
+        {
+          "src": "/projects/bionova-florida/homepage-thumbnail-1280.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 156902
+        },
+        {
+          "src": "/projects/bionova-florida/homepage-thumbnail-1600.webp",
+          "width": 1600,
+          "height": 1000,
+          "bytes": 222574
+        }
+      ]
+    }
+  ]
+}

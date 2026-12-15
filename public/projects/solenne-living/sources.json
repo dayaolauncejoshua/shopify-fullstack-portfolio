@@ -1,0 +1,245 @@
+{
+  "description": "Four user-supplied Solenne Living storefront screenshots. Cover and lead are homepage crops; the gallery preserves all four full captures. No generated screenshot content. Prices reflect captured screens.",
+  "sources": [
+    {
+      "key": "homepage",
+      "file": "solennelivingapparel.com_.png",
+      "sha256": "ff0c68a06a73acc1c56d62118ce208e7fe646cea694212b6ded29cda581ad638",
+      "width": 1975,
+      "height": 5547
+    },
+    {
+      "key": "collection",
+      "file": "solennelivingapparel.com_collections_sl-clothing-all_sort_by=manual.png",
+      "sha256": "cba2b77fbc896eb5a193101e9e46e405366c050a853565e50166b9522668d42e",
+      "width": 1975,
+      "height": 3612
+    },
+    {
+      "key": "story",
+      "file": "solennelivingapparel.com_pages_our-story.png",
+      "sha256": "62fd75e51dbd98073a90eff5db32971c7f7b672e1f96ce7c146423155ad3aef6",
+      "width": 1975,
+      "height": 1924
+    },
+    {
+      "key": "cart",
+      "file": "solennelivingapparel.com_cart.png",
+      "sha256": "d186b8e2a94d0376a42f5b15e7c6ba8d5cfbe3944c6b9cb8bf61b3e39f723905",
+      "width": 1975,
+      "height": 2115
+    }
+  ],
+  "assets": [
+    {
+      "asset": "cover",
+      "source": "homepage",
+      "crop": {
+        "left": 700,
+        "top": 207,
+        "width": 1212,
+        "height": 630
+      },
+      "variants": [
+        {
+          "src": "/projects/solenne-living/cover-480.webp",
+          "width": 480,
+          "height": 250,
+          "bytes": 20928
+        },
+        {
+          "src": "/projects/solenne-living/cover-768.webp",
+          "width": 768,
+          "height": 399,
+          "bytes": 46868
+        },
+        {
+          "src": "/projects/solenne-living/cover-1212.webp",
+          "width": 1212,
+          "height": 630,
+          "bytes": 116174
+        }
+      ]
+    },
+    {
+      "asset": "hero",
+      "source": "homepage",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 930
+      },
+      "variants": [
+        {
+          "src": "/projects/solenne-living/hero-480.webp",
+          "width": 480,
+          "height": 226,
+          "bytes": 14304
+        },
+        {
+          "src": "/projects/solenne-living/hero-768.webp",
+          "width": 768,
+          "height": 362,
+          "bytes": 31434
+        },
+        {
+          "src": "/projects/solenne-living/hero-1280.webp",
+          "width": 1280,
+          "height": 603,
+          "bytes": 71422
+        },
+        {
+          "src": "/projects/solenne-living/hero-1920.webp",
+          "width": 1920,
+          "height": 904,
+          "bytes": 141022
+        }
+      ]
+    },
+    {
+      "asset": "homepage",
+      "source": "homepage",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 5547
+      },
+      "variants": [
+        {
+          "src": "/projects/solenne-living/homepage-480.webp",
+          "width": 480,
+          "height": 1348,
+          "bytes": 68788
+        },
+        {
+          "src": "/projects/solenne-living/homepage-768.webp",
+          "width": 768,
+          "height": 2157,
+          "bytes": 150768
+        },
+        {
+          "src": "/projects/solenne-living/homepage-1280.webp",
+          "width": 1280,
+          "height": 3595,
+          "bytes": 367964
+        },
+        {
+          "src": "/projects/solenne-living/homepage-1920.webp",
+          "width": 1920,
+          "height": 5393,
+          "bytes": 742704
+        }
+      ]
+    },
+    {
+      "asset": "collection",
+      "source": "collection",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 3612
+      },
+      "variants": [
+        {
+          "src": "/projects/solenne-living/collection-480.webp",
+          "width": 480,
+          "height": 878,
+          "bytes": 42584
+        },
+        {
+          "src": "/projects/solenne-living/collection-768.webp",
+          "width": 768,
+          "height": 1405,
+          "bytes": 94152
+        },
+        {
+          "src": "/projects/solenne-living/collection-1280.webp",
+          "width": 1280,
+          "height": 2341,
+          "bytes": 226828
+        },
+        {
+          "src": "/projects/solenne-living/collection-1920.webp",
+          "width": 1920,
+          "height": 3511,
+          "bytes": 427386
+        }
+      ]
+    },
+    {
+      "asset": "story",
+      "source": "story",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1924
+      },
+      "variants": [
+        {
+          "src": "/projects/solenne-living/story-480.webp",
+          "width": 480,
+          "height": 468,
+          "bytes": 12678
+        },
+        {
+          "src": "/projects/solenne-living/story-768.webp",
+          "width": 768,
+          "height": 748,
+          "bytes": 28744
+        },
+        {
+          "src": "/projects/solenne-living/story-1280.webp",
+          "width": 1280,
+          "height": 1247,
+          "bytes": 66876
+        },
+        {
+          "src": "/projects/solenne-living/story-1920.webp",
+          "width": 1920,
+          "height": 1870,
+          "bytes": 119330
+        }
+      ]
+    },
+    {
+      "asset": "cart",
+      "source": "cart",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 2115
+      },
+      "variants": [
+        {
+          "src": "/projects/solenne-living/cart-480.webp",
+          "width": 480,
+          "height": 514,
+          "bytes": 11424
+        },
+        {
+          "src": "/projects/solenne-living/cart-768.webp",
+          "width": 768,
+          "height": 822,
+          "bytes": 25012
+        },
+        {
+          "src": "/projects/solenne-living/cart-1280.webp",
+          "width": 1280,
+          "height": 1371,
+          "bytes": 60460
+        },
+        {
+          "src": "/projects/solenne-living/cart-1920.webp",
+          "width": 1920,
+          "height": 2056,
+          "bytes": 112664
+        }
+      ]
+    }
+  ]
+}

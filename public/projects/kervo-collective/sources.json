@@ -1,0 +1,252 @@
+{
+  "description": "Five supplied Kervo screenshots cropped to homepage, collection, running apparel, cart and support/guide views. Repeated footer and extra capture whitespace omitted where practical. Source screenshots are not reconstructed or recolored. Larger links open the chosen crop.",
+  "sources": [
+    {
+      "key": "homepage",
+      "file": "kervocollective.com_.png",
+      "sha256": "fefa471223005e32716dbbccb3323c9d035f0547fceb84ad73c606e79e6d25da",
+      "width": 1975,
+      "height": 4905
+    },
+    {
+      "key": "collection",
+      "file": "kervocollective.com_collections_all_sort_by=featured (1).png",
+      "sha256": "2b934e4ca7b761f9b712eae9d25782cbc9c233448757191d180a731ce92cb979",
+      "width": 1975,
+      "height": 2488
+    },
+    {
+      "key": "running",
+      "file": "kervocollective.com_collections_all_sort_by=featured.png",
+      "sha256": "bb5c3bfe20bea4176693581a647eea88feaa8da9c5473717f7ed047e4c282884",
+      "width": 1975,
+      "height": 2488
+    },
+    {
+      "key": "cart",
+      "file": "kervocollective.com_cart.png",
+      "sha256": "7aef4aab773bbc8301f7231f463a86b39c68986c415eeeb53e9b92723600dc83",
+      "width": 1975,
+      "height": 1293
+    },
+    {
+      "key": "contact",
+      "file": "kervocollective.com_pages_contact.png",
+      "sha256": "49542dd43593eb705f86ba602fb22b6c37a07a0644602350e06c97fae6689648",
+      "width": 1975,
+      "height": 1246
+    }
+  ],
+  "assets": [
+    {
+      "asset": "cover",
+      "source": "homepage",
+      "crop": {
+        "left": 1050,
+        "top": 124,
+        "width": 925,
+        "height": 850
+      },
+      "variants": [
+        {
+          "src": "/projects/kervo-collective/cover-480.webp",
+          "width": 480,
+          "height": 441,
+          "bytes": 13838
+        },
+        {
+          "src": "/projects/kervo-collective/cover-768.webp",
+          "width": 768,
+          "height": 706,
+          "bytes": 24062
+        },
+        {
+          "src": "/projects/kervo-collective/cover-925.webp",
+          "width": 925,
+          "height": 850,
+          "bytes": 30426
+        }
+      ]
+    },
+    {
+      "asset": "hero",
+      "source": "homepage",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1025
+      },
+      "variants": [
+        {
+          "src": "/projects/kervo-collective/hero-480.webp",
+          "width": 480,
+          "height": 249,
+          "bytes": 12338
+        },
+        {
+          "src": "/projects/kervo-collective/hero-768.webp",
+          "width": 768,
+          "height": 399,
+          "bytes": 22572
+        },
+        {
+          "src": "/projects/kervo-collective/hero-1280.webp",
+          "width": 1280,
+          "height": 664,
+          "bytes": 42086
+        },
+        {
+          "src": "/projects/kervo-collective/hero-1920.webp",
+          "width": 1920,
+          "height": 996,
+          "bytes": 68464
+        }
+      ]
+    },
+    {
+      "asset": "collection",
+      "source": "collection",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1020
+      },
+      "variants": [
+        {
+          "src": "/projects/kervo-collective/collection-480.webp",
+          "width": 480,
+          "height": 248,
+          "bytes": 9752
+        },
+        {
+          "src": "/projects/kervo-collective/collection-768.webp",
+          "width": 768,
+          "height": 397,
+          "bytes": 19924
+        },
+        {
+          "src": "/projects/kervo-collective/collection-1280.webp",
+          "width": 1280,
+          "height": 661,
+          "bytes": 40774
+        },
+        {
+          "src": "/projects/kervo-collective/collection-1920.webp",
+          "width": 1920,
+          "height": 992,
+          "bytes": 74896
+        }
+      ]
+    },
+    {
+      "asset": "running",
+      "source": "running",
+      "crop": {
+        "left": 288,
+        "top": 1040,
+        "width": 1400,
+        "height": 500
+      },
+      "variants": [
+        {
+          "src": "/projects/kervo-collective/running-480.webp",
+          "width": 480,
+          "height": 171,
+          "bytes": 11096
+        },
+        {
+          "src": "/projects/kervo-collective/running-768.webp",
+          "width": 768,
+          "height": 274,
+          "bytes": 22410
+        },
+        {
+          "src": "/projects/kervo-collective/running-1280.webp",
+          "width": 1280,
+          "height": 457,
+          "bytes": 48314
+        },
+        {
+          "src": "/projects/kervo-collective/running-1400.webp",
+          "width": 1400,
+          "height": 500,
+          "bytes": 56752
+        }
+      ]
+    },
+    {
+      "asset": "cart",
+      "source": "cart",
+      "crop": {
+        "left": 258,
+        "top": 155,
+        "width": 1460,
+        "height": 620
+      },
+      "variants": [
+        {
+          "src": "/projects/kervo-collective/cart-480.webp",
+          "width": 480,
+          "height": 204,
+          "bytes": 5388
+        },
+        {
+          "src": "/projects/kervo-collective/cart-768.webp",
+          "width": 768,
+          "height": 326,
+          "bytes": 10636
+        },
+        {
+          "src": "/projects/kervo-collective/cart-1280.webp",
+          "width": 1280,
+          "height": 544,
+          "bytes": 22822
+        },
+        {
+          "src": "/projects/kervo-collective/cart-1460.webp",
+          "width": 1460,
+          "height": 620,
+          "bytes": 25822
+        }
+      ]
+    },
+    {
+      "asset": "contact",
+      "source": "contact",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1975,
+        "height": 1140
+      },
+      "variants": [
+        {
+          "src": "/projects/kervo-collective/contact-480.webp",
+          "width": 480,
+          "height": 277,
+          "bytes": 11304
+        },
+        {
+          "src": "/projects/kervo-collective/contact-768.webp",
+          "width": 768,
+          "height": 443,
+          "bytes": 23472
+        },
+        {
+          "src": "/projects/kervo-collective/contact-1280.webp",
+          "width": 1280,
+          "height": 739,
+          "bytes": 50940
+        },
+        {
+          "src": "/projects/kervo-collective/contact-1920.webp",
+          "width": 1920,
+          "height": 1108,
+          "bytes": 90312
+        }
+      ]
+    }
+  ]
+}

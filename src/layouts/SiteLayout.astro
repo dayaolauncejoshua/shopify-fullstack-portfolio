@@ -1,0 +1,65 @@
+---
+import Header from '../components/Header.astro';
+import { ClientRouter } from 'astro:transitions';
+import Footer from '../components/Footer.astro';
+import BrandLoader from '../components/BrandLoader.astro';
+import '@fontsource-variable/dm-sans';
+import '@fontsource/ibm-plex-mono/400.css';
+import '@fontsource/ibm-plex-mono/latin-500.css';
+import '../styles/global.css';
+import '../styles/overhaul.css';
+import '../styles/scroll-experience.css';
+import '../styles/navigation.css';
+import '../styles/project-media.css';
+import '../styles/theme.css';
+import '../styles/actions.css';
+import '../styles/page-transitions.css';
+import '../styles/brand.css';
+interface Props { title?: string; description?: string; }
+const { title = 'Launce Dayao — Shopify & Full-Stack Developer', description = 'Launce Joshua Dayao is a Shopify specialist and full-stack developer in La Union, Philippines. Storefronts, applications, AI integrations and technical delivery.' } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#f0f1fa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)" />
+    <script is:inline>
+      // A bounded, optional brand introduction; HTML remains usable if enhancement
+      // fails. Reduced motion skips the full-screen sequence before first paint.
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.setAttribute('data-intro', '');
+        setTimeout(() => {
+          if (!document.documentElement.hasAttribute('data-intro')) return;
+          document.documentElement.removeAttribute('data-intro');
+          document.querySelector('#brand-loader')?.setAttribute('data-state', 'idle');
+          document.querySelector('main')?.removeAttribute('aria-busy');
+        }, 4000);
+      }
+      // Resolve before the body paints, including saved preferences on new routes.
+      (() => {
+        let saved;
+        try { saved = localStorage.getItem('launce-theme'); } catch {}
+        const theme = saved === 'light' || saved === 'dark' ? saved : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = theme;
+        document.querySelectorAll('meta[name="theme-color"]').forEach(meta => meta.content = theme === 'dark' ? '#101114' : '#f0f1fa');
+      })();
+    </script>
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{title}</title>
+    <ClientRouter fallback="swap" />
+  </head>
+  <body id="top">
+    <BrandLoader />
+    <a href="#main" class="skip-link">Skip to content</a>
+    <Header />
+    <main id="main"><slot /></main>
+    <Footer />
+    <script>import '../motion/experience';</script>
+  </body>
+</html>
