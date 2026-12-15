@@ -1,3 +1,14 @@
+# About skill emphasis and temporary collaboration visibility
+
+2026-12-16: the user requested hiding the Collaboration note on ROMY and Senior
+Care Essentials for now. Retain the RAD wording in the typed project data and
+set showAttribution=false on these two entries; omit the whole row from rendered
+HTML. Contribution lists and existing-storefront/subscription scopes remain
+unchanged. This user preference supersedes earlier visible-attribution notes.
+
+About toolkit skill names are enlarged and use the main text color so visitors
+can scan them easily. Existing categories and skill content are unchanged.
+
 # Deployment setup
 
 The user approved Cloudflare hosting connected to the existing public GitHub
@@ -5,8 +16,8 @@ repo so main-branch pushes can rebuild and deploy. Site content is unchanged.
 Repository configuration is ready and the first Cloudflare deployment succeeded
 at https://portfolio.launce-dayao.workers.dev after the user-requested personal
 URL rename. The existing Worker identity/deployment is preserved. GitHub
-integration and push-triggered deployment remain pending; do not claim automatic
-deployment until that provider state is verified.
+integration is now active: GitHub reports a successful Workers Builds: portfolio
+check on main. Future changes should be checked against the corresponding build.
 
 # Portfolio implementation credit
 

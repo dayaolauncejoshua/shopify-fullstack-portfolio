@@ -1,3 +1,15 @@
+# 2026-12-16 - Attribution visibility and About skills
+
+Add an optional showAttribution flag, defaulting to visible, to the typed Project
+model. Set it false only for ROMY and Senior Care Essentials per the user's
+temporary-hide request. The case template omits the complete Collaboration row
+while retaining the source attribution and all responsibility/scope data.
+Update the existing content-integrity test to validate the visibility flag.
+
+Use page-scoped About toolkit typography overrides so the homepage skill sizes
+and other project metadata are unaffected. Increase size/weight/contrast, keep
+native text wrapping and stack the groups on mobile. Motion behavior is unchanged.
+
 # 2026-12-15 - Personal hosting URL
 
 Rename the existing Worker through the partial-update API by immutable UUID,

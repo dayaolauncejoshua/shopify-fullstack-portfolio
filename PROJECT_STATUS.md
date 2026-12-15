@@ -1,4 +1,22 @@
-# Current revision - Personal portfolio URL
+# Current revision - About skills and Collaboration notes
+
+2026-12-16: temporarily hid the Collaboration row for ROMY and Senior Care
+Essentials, retaining the attribution text behind showAttribution=false in
+source. Existing contribution/scope wording is unchanged. Enlarged About skills
+to 20-30px with stronger weight and primary text color, larger group headings,
+and one-column mobile layout. No new motion or dependencies.
+
+The full Cloudflare build passes: 19 pages, zero type diagnostics, all 16 tests;
+the existing large-chunk warning remains. Edge checks pass at 2448px dark mode,
+1440px reduced motion, 820px tablet, 390px touch/dark mode and 320px with JavaScript
+disabled. All 17 skills use at least 20px primary-color text without overflow;
+both cases omit the Collaboration row and retain every contribution. Reviewed
+screenshots/results are in outputs/about-skills/. Mobile checks are emulated.
+GitHub now shows a successful Workers Builds: portfolio check on main, confirming
+that the Cloudflare GitHub connection is active. Publish this revision through
+the connected build and verify its result.
+
+# Previous revision - Personal portfolio URL
 
 2026-12-15: renamed the existing Cloudflare Worker to portfolio and its sole
 account subdomain to launce-dayao, as requested. The public address is now:

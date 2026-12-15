@@ -60,7 +60,12 @@ test('contribution boundaries and placeholder disclosures survive rendering', as
       assert.match(html, /Project screenshots/);
       assert.doesNotMatch(html, /Typographic project study|imagery pending/i);
       assert.doesNotMatch(html, /Screenshots supplied by Launce|Brand imagery and photography/);
-      if (project.attribution) assert.ok(html.includes(project.attribution), 'preserve documented attribution');
+      if (project.attribution) {
+        if (project.showAttribution === false) {
+          assert.ok(!html.includes(project.attribution), 'temporarily hidden attribution stays out of rendered HTML');
+          assert.doesNotMatch(html, /<dt>Collaboration<\/dt>/);
+        } else assert.ok(html.includes(project.attribution), 'preserve visible documented attribution');
+      }
     } else assert.match(html, /Typographic project study/);
   }
 });

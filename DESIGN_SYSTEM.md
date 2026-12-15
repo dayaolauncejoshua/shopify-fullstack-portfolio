@@ -1,3 +1,12 @@
+# About toolkit readability
+
+The About toolkit uses 20-30px skill names (clamp(20px, 1.25vw, 30px)), weight 550,
+1.5 line height and the primary ink color. Group headings use 24-36px at weight
+600. Keep the plain list layout with 8px vertical item padding and 48px row gaps.
+Retain four wide-screen columns, two at the existing tablet breakpoint and one
+below 700px so long skill names fit without truncation. No cards, badges or
+proficiency ratings are added.
+
 # Deployment behavior
 
 The personal hosting URL is portfolio.launce-dayao.workers.dev. URL naming does

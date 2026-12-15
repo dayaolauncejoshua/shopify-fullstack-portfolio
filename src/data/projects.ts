@@ -47,6 +47,7 @@ export interface Project {
   featured?: boolean;
   url?: string;
   attribution?: string;
+  showAttribution?: boolean;
   media: ProjectMedia[];
   preview?: ProjectMedia;
   mediaIntro?: string;
@@ -65,6 +66,7 @@ export const projects: Project[] = [
     responsibilities: ['Developed editable, reorderable editorial templates and campaign layouts.', 'Built blog archives and article templates, and refined typography, spacing and responsive layouts.', 'Developed the OUR WORLD mega menu and improved store search.', 'Optimized image and video delivery with lazy loading, media prioritization and device-specific delivery.', 'Implemented responsive Vimeo embeds, posters and viewport playback with reduced-motion support.', 'Fixed location-based purchase restrictions for eligible international customers.'],
     technologies: ['Shopify', 'Vimeo', 'Responsive media'], tone: 'sand', featured: true,
     url: 'https://romythebrand.com', attribution: 'Delivered through RAD. Responsibilities listed here describe my contribution.',
+    showAttribution: false, // Temporarily hidden at the user's request; retain source context.
     preview: romyPreview, media: romyMedia,
     mediaIntro: 'Campaign layouts, editorial archives, navigation and location-based browsing from the existing ROMY storefront.',
     contentStatus: 'documented-scope',
@@ -76,6 +78,7 @@ export const projects: Project[] = [
     responsibilities: ['Developed responsive Shopify sections in Liquid, JavaScript, HTML and CSS.', 'Implemented an alarm purchase flow with monthly and annual monitoring subscriptions using Shopify Selling Plans.', 'Worked on cart validation and subscription purchase terms.', 'Resolved conflicting contact-form submissions while preserving Shopify’s native CAPTCHA, and added inline disclaimers for mobile layouts.', 'Tested selections, cart totals, recurring charges and checkout on desktop, iPhone and Android.', 'Configured GA4 and Search Console, and prepared staff documentation for subscription orders through draft invoices and customer-completed checkout.'],
     technologies: ['Shopify Liquid', 'JavaScript', 'Selling Plans', 'GA4', 'Search Console'], tone: 'green', featured: true,
     url: 'https://seniorcareessentials.com.au', attribution: 'Delivered through RAD. Responsibilities listed here describe my contribution.',
+    showAttribution: false, // Temporarily hidden at the user's request; retain source context.
     preview: scePreview, media: sceMedia,
     mediaIntro: 'Supplied captures of the storefront, product selection, call-back form, monthly and annual checkout, and merchant purchase-option workflow. Personal details are permanently redacted. Prices reflect the captured screens.',
     contentStatus: 'documented-scope',

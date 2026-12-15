@@ -23,7 +23,8 @@ under Cloudflare's current pricing, and a workers.dev address is available.
 The repository is prepared for automatic GitHub deployments with Workers Builds.
 The first deployment is at:
 https://portfolio.launce-dayao.workers.dev
-GitHub integration must still be connected in the Cloudflare dashboard.
+GitHub integration is connected for `main`; Cloudflare's Workers Builds check
+reports deployment results on the corresponding GitHub commit.
 
 `wrangler.jsonc` serves `dist/` as static assets, enforces trailing slashes and
 returns the custom 404 page for missing routes. No SSR adapter or paid backend

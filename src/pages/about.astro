@@ -76,6 +76,21 @@ import ProfileLinks from '../components/ProfileLinks.astro';
 </SiteLayout>
 
 <style>
+  .toolkit-grid { gap: 48px 35px; }
+  .toolkit-grid > div { min-width: 0; }
+  .toolkit-grid h3 {
+    font-size: clamp(24px, 1.6vw, 36px);
+    font-weight: 600;
+    line-height: 1.25;
+    margin-top: 0;
+  }
+  .toolkit-grid li {
+    font-size: clamp(20px, 1.25vw, 30px);
+    font-weight: 550;
+    line-height: 1.5;
+    color: var(--ink);
+    padding-block: 8px;
+  }
   .about-portrait { min-width: 0; }
   .about-portrait img {
     display: block;
@@ -102,6 +117,7 @@ import ProfileLinks from '../components/ProfileLinks.astro';
   .about-interests-copy { margin-top: 42px; align-items: start; }
   .about-interests-copy h2 { font-size: clamp(32px, 3vw, 48px); }
   @media (max-width: 700px) {
+    .toolkit-grid { grid-template-columns: 1fr; gap: 36px; }
     .about-working-grid, .about-interests-copy { grid-template-columns: 1fr; }
     .about-working h2 { margin-block: 32px 35px; }
     .about-interests-copy { margin-top: 32px; }
