@@ -22,7 +22,7 @@ free hosting option for this project. Static-file requests are free/unlimited
 under Cloudflare's current pricing, and a workers.dev address is available.
 The repository is prepared for automatic GitHub deployments with Workers Builds.
 The first deployment is at:
-https://shopify-fullstack-portfolio.launce-portfolio.workers.dev
+https://portfolio.launce-dayao.workers.dev
 GitHub integration must still be connected in the Cloudflare dashboard.
 
 `wrangler.jsonc` serves `dist/` as static assets, enforces trailing slashes and
@@ -34,7 +34,7 @@ is needed. `.node-version` selects Node 24.22.1; Wrangler is pinned in the lockf
 1. In Cloudflare, open **Workers & Pages** and connect GitHub. If a Worker was
    already deployed from the CLI, open it, then **Settings > Builds > Connect**.
 2. Authorize Cloudflare for **only** `dayaolauncejoshua/shopify-fullstack-portfolio`.
-3. Use Worker name `shopify-fullstack-portfolio`, matching `wrangler.jsonc`.
+3. Use Worker name `portfolio`, matching `wrangler.jsonc`.
 4. Set production branch `main`, root directory `/`, build command
    `npm run build:cloudflare` and deploy command `npm run deploy`.
 5. Enable automatic production deployments. Non-production previews are optional.

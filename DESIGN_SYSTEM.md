@@ -1,5 +1,8 @@
 # Deployment behavior
 
+The personal hosting URL is portfolio.launce-dayao.workers.dev. URL naming does
+not introduce any design/content change.
+
 Cloudflare serves the same static design and client-side 3D experience. Keep
 Astro's trailing-slash routes, the authored 404 page, responsive media and all
 static/reduced-motion fallbacks. No hosting badges, provider branding or new

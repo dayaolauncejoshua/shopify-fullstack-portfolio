@@ -1,3 +1,15 @@
+# 2026-12-15 - Personal hosting URL
+
+Rename the existing Worker through the partial-update API by immutable UUID,
+rather than deploying a new Worker, so settings and deployment identity remain.
+Use Worker name portfolio and account subdomain launce-dayao for the URL
+portfolio.launce-dayao.workers.dev. Verified the account contains only this
+Worker before replacing the account subdomain. Cloudflare rejected an in-place
+subdomain PUT because a subdomain was already registered; the documented
+delete/create operations registered the available replacement. Application
+code/assets and the GitHub repo are unchanged; wrangler.jsonc now targets the
+renamed Worker. Keep the browser-based GitHub auto-deploy step separate.
+
 # 2026-12-15 - Cloudflare Workers Builds
 
 The user now authorizes GitHub-connected deployment. Use an assets-only Worker

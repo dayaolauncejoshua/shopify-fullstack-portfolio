@@ -1,4 +1,23 @@
-# Current revision - Cloudflare deployment setup
+# Current revision - Personal portfolio URL
+
+2026-12-15: renamed the existing Cloudflare Worker to portfolio and its sole
+account subdomain to launce-dayao, as requested. The public address is now:
+https://portfolio.launce-dayao.workers.dev
+Worker UUID 879aeb6b120542baad9ec0124dfe366f is preserved, retaining its deployed
+content/settings. Updated wrangler.jsonc and the setup guide. The GitHub repo
+name remains shopify-fullstack-portfolio; future deployments target portfolio.
+The old workers.dev address is replaced. GitHub auto-deploy connection is still
+unconfirmed and must not be described as working without verification.
+
+Validation: Cloudflare confirms the new Worker/subdomain with the same UUID;
+Wrangler dry run accepts all 521 assets, and redeployment succeeds as version
+daacf9ff-3df9-4883-aab2-5e8d6e98e8ea without changing any asset files. HTTPS
+provisioning completed after the initial handshake failure. Desktop/mobile Edge
+checks pass at the new URL: home/About, portrait, education, resume, case route,
+404 handling, no console errors or horizontal overflow. Results/screenshots are
+in outputs/cloudflare-rename/.
+
+# Previous revision - Cloudflare deployment setup
 
 2026-12-15: prepared the user's requested GitHub-connected Cloudflare deployment.
 Added an assets-only Wrangler config for shopify-fullstack-portfolio, with
